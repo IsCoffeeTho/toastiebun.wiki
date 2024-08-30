@@ -6,42 +6,67 @@
 
 # Type Alias: cookieOptions
 
-> **cookieOptions**: `object`
+```ts
+type cookieOptions: object;
+```
 
 ## Type declaration
 
 ### domain?
 
-> `optional` **domain**: `string`
+```ts
+optional domain: string;
+```
 
 ### expires?
 
-> `optional` **expires**: `Date`
+```ts
+optional expires: Date;
+```
 
 ### httpOnly?
 
-> `optional` **httpOnly**: `boolean`
+```ts
+optional httpOnly: boolean;
+```
 
 ### maxAge?
 
-> `optional` **maxAge**: `Number`
+```ts
+optional maxAge: Number;
+```
 
 ### path?
 
-> `optional` **path**: [`path`](../wiki/toastiebun.TypeAlias.path)
-
-### sameSite?
-
-> `optional` **sameSite**: `boolean` \| `"strict"` \| `"Strict"` \| `"lax"` \| `"Lax"` \| `"none"` \| `"None"`
+```ts
+optional path: toastiebun.path;
+```
 
 ### secure?
 
-> `optional` **secure**: `boolean`
+```ts
+optional secure: boolean;
+```
 
 ### signed?
 
-> `optional` **signed**: `boolean`
+```ts
+optional signed: boolean;
+```
+
+### sameSite?
+
+```ts
+optional sameSite: 
+  | boolean
+  | "strict"
+  | "Strict"
+  | "lax"
+  | "Lax"
+  | "none"
+  | "None";
+```
 
 ## Defined in
 
-[toastiebun.d.ts:219](https://github.com/IsCoffeeTho/toastiebun/blob/5a302282d0bfc78c98d8bb66c3467015c6b8d075/src/toastiebun.d.ts#L219)
+[toastiebun.d.ts:228](https://github.com/IsCoffeeTho/toastiebun/blob/8d1b42b8ca5c3bcb804c8e69c2245cd94a07b747/src/toastiebun.d.ts#L228)

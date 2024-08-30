@@ -6,20 +6,20 @@
 
 # Type Alias: nextFn()
 
-> **nextFn**: (`ctx`?) => `any`
+```ts
+type nextFn: () => any;
+```
 
-**`Internal`**
-
-## Parameters
-
-• **ctx?**: `any`
-
-unused
+Anonymous function that can not be manipulated
 
 ## Returns
 
 `any`
 
+## See
+
+[handlerFunction](../wiki/toastiebun.TypeAlias.handlerFunction)
+
 ## Defined in
 
-[toastiebun.d.ts:72](https://github.com/IsCoffeeTho/toastiebun/blob/5a302282d0bfc78c98d8bb66c3467015c6b8d075/src/toastiebun.d.ts#L72)
+[toastiebun.d.ts:73](https://github.com/IsCoffeeTho/toastiebun/blob/8d1b42b8ca5c3bcb804c8e69c2245cd94a07b747/src/toastiebun.d.ts#L73)

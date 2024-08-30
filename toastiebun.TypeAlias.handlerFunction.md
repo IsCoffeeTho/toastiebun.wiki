@@ -6,7 +6,9 @@
 
 # Type Alias: handlerFunction()
 
-> **handlerFunction**: (`req`, `res`, `next`) => `any`
+```ts
+type handlerFunction: (req, res, next) => any;
+```
 
 HTTP Handler Function
 
@@ -16,11 +18,11 @@ the next handler in the stack `next()`.
 
 ## Parameters
 
-• **req**: `request`
+• **req**: [`request`](../wiki/Class.request)
 
 The HTTP request object.
 
-• **res**: `response`
+• **res**: [`response`](../wiki/Class.response)
 
 The HTTP response object to modify.
 
@@ -32,6 +34,10 @@ The callback function to call the next Handler (if any).
 
 `any`
 
+## See
+
+[server.all](../wiki/Class.server#all)
+
 ## Defined in
 
-[toastiebun.d.ts:86](https://github.com/IsCoffeeTho/toastiebun/blob/5a302282d0bfc78c98d8bb66c3467015c6b8d075/src/toastiebun.d.ts#L86)
+[toastiebun.d.ts:89](https://github.com/IsCoffeeTho/toastiebun/blob/8d1b42b8ca5c3bcb804c8e69c2245cd94a07b747/src/toastiebun.d.ts#L89)

@@ -6,7 +6,9 @@
 
 # Type Alias: eventHandler()\<events\>
 
-> **eventHandler**\<`events`\>: \<`ev`\>(`eventName`, `fn`) => `any`
+```ts
+type eventHandler<events>: <ev>(eventName, fn) => any;
+```
 
 ## Type Parameters
 
@@ -28,4 +30,4 @@
 
 ## Defined in
 
-[toastiebun.d.ts:240](https://github.com/IsCoffeeTho/toastiebun/blob/5a302282d0bfc78c98d8bb66c3467015c6b8d075/src/toastiebun.d.ts#L240)
+[toastiebun.d.ts:249](https://github.com/IsCoffeeTho/toastiebun/blob/8d1b42b8ca5c3bcb804c8e69c2245cd94a07b747/src/toastiebun.d.ts#L249)

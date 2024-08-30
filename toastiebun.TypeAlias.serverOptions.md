@@ -6,26 +6,30 @@
 
 # Type Alias: serverOptions
 
-> **serverOptions**: `object`
+```ts
+type serverOptions: object;
+```
 
 ## Type declaration
 
 ### tls?
 
-> `optional` **tls**: `object`
-
-### tls.cert
-
-> **cert**: `BunFile`
+```ts
+optional tls: object;
+```
 
 ### tls.key
 
-> **key**: `BunFile`
+```ts
+key: BunFile;
+```
 
-## Template
+### tls.cert
 
-Marked **T**o **B**e **M**odified
+```ts
+cert: BunFile;
+```
 
 ## Defined in
 
-[toastiebun.d.ts:212](https://github.com/IsCoffeeTho/toastiebun/blob/5a302282d0bfc78c98d8bb66c3467015c6b8d075/src/toastiebun.d.ts#L212)
+[toastiebun.d.ts:221](https://github.com/IsCoffeeTho/toastiebun/blob/8d1b42b8ca5c3bcb804c8e69c2245cd94a07b747/src/toastiebun.d.ts#L221)

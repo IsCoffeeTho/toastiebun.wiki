@@ -8,30 +8,36 @@
 
 ## Properties
 
-### close
+### data
 
-> **close**: [`number`, `string`]
+```ts
+data: [Buffer];
+```
 
 #### Defined in
 
-[toastiebun.d.ts:235](https://github.com/IsCoffeeTho/toastiebun/blob/5a302282d0bfc78c98d8bb66c3467015c6b8d075/src/toastiebun.d.ts#L235)
+[toastiebun.d.ts:243](https://github.com/IsCoffeeTho/toastiebun/blob/8d1b42b8ca5c3bcb804c8e69c2245cd94a07b747/src/toastiebun.d.ts#L243)
 
 ***
 
-### data
+### close
 
-> **data**: [`Buffer`]
+```ts
+close: [number, string];
+```
 
 #### Defined in
 
-[toastiebun.d.ts:234](https://github.com/IsCoffeeTho/toastiebun/blob/5a302282d0bfc78c98d8bb66c3467015c6b8d075/src/toastiebun.d.ts#L234)
+[toastiebun.d.ts:244](https://github.com/IsCoffeeTho/toastiebun/blob/8d1b42b8ca5c3bcb804c8e69c2245cd94a07b747/src/toastiebun.d.ts#L244)
 
 ***
 
 ### error
 
-> **error**: [`Error`]
+```ts
+error: [Error];
+```
 
 #### Defined in
 
-[toastiebun.d.ts:236](https://github.com/IsCoffeeTho/toastiebun/blob/5a302282d0bfc78c98d8bb66c3467015c6b8d075/src/toastiebun.d.ts#L236)
+[toastiebun.d.ts:245](https://github.com/IsCoffeeTho/toastiebun/blob/8d1b42b8ca5c3bcb804c8e69c2245cd94a07b747/src/toastiebun.d.ts#L245)

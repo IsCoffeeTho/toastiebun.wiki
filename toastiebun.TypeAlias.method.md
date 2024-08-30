@@ -6,9 +6,14 @@
 
 # Type Alias: method
 
-> **method**: `"GET"` \| `"POST"` \| `"PUT"` \| `"PATCH"` \| `"DELETE"` \| `"*"` \| `"MIDDLEWARE"` \| `"WS"`
-
-**`Internal`**
+```ts
+type method: 
+  | "GET"
+  | "POST"
+  | "PUT"
+  | "PATCH"
+  | "DELETE";
+```
 
 Represents HTTP methods commonly used in web development, including a catch all `"*"` and a `"MIDDLEWARE"` indicator
 to express special handling
@@ -19,14 +24,11 @@ The `method` type represents standard HTTP methods as strings, such as:
 - `"PUT"`: The HTTP PUT method updates a resource or creates one if it doesn't exist.
 - `"DELETE"`: The HTTP DELETE method deletes a specified resource.
 - `"PATCH"`: The HTTP PATCH method applies partial modifications to a resource.
-- `"HEAD"`: The HTTP HEAD method retrieves headers of a specified resource without the body.
-- `"OPTIONS"`: The HTTP OPTIONS method retrieves information about the communication options.
 
-***as well as***
-- `"*"`: Represents a wildcard that encompasses all HTTP methods.
-- `"MIDDLEWARE"`: Represents a custom value for middleware handling, where a request is sent
-to a sub-handler to modify or decorate it as it's being processed.
+## Note for Development
+You may notice the missing `HEAD`, `TRACE`, `CONNECTION` and `OPTIONS` methods. These methods are
+purposely omitted from the Library due to them already being handled
 
 ## Defined in
 
-[toastiebun.d.ts:66](https://github.com/IsCoffeeTho/toastiebun/blob/5a302282d0bfc78c98d8bb66c3467015c6b8d075/src/toastiebun.d.ts#L66)
+[toastiebun.d.ts:64](https://github.com/IsCoffeeTho/toastiebun/blob/8d1b42b8ca5c3bcb804c8e69c2245cd94a07b747/src/toastiebun.d.ts#L64)

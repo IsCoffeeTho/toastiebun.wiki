@@ -6,7 +6,9 @@
 
 # Type Alias: websocketHandler()
 
-> **websocketHandler**: (`ws`) => `void`
+```ts
+type websocketHandler: (ws) => void;
+```
 
 WebSocket Handler Function
 
@@ -24,4 +26,4 @@ The Websocket to hook.
 
 ## Defined in
 
-[toastiebun.d.ts:96](https://github.com/IsCoffeeTho/toastiebun/blob/5a302282d0bfc78c98d8bb66c3467015c6b8d075/src/toastiebun.d.ts#L96)
+[toastiebun.d.ts:99](https://github.com/IsCoffeeTho/toastiebun/blob/8d1b42b8ca5c3bcb804c8e69c2245cd94a07b747/src/toastiebun.d.ts#L99)
