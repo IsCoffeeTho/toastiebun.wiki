@@ -69,4 +69,4 @@ optional sameSite:
 
 ## Defined in
 
-[toastiebun.d.ts:228](https://github.com/IsCoffeeTho/toastiebun/blob/2a4a9dfe71f6b4b508a686f394f3b73f65ab82ad/src/toastiebun.d.ts#L228)
+[toastiebun.d.ts:228](https://github.com/IsCoffeeTho/toastiebun/blob/4ace8517997ac40f4f6215c78c49370de24e1ea4/src/toastiebun.d.ts#L228)
