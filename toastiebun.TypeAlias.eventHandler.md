@@ -30,4 +30,4 @@ type eventHandler<events>: <ev>(eventName, fn) => any;
 
 ## Defined in
 
-[toastiebun.d.ts:249](https://github.com/IsCoffeeTho/toastiebun/blob/8d1b42b8ca5c3bcb804c8e69c2245cd94a07b747/src/toastiebun.d.ts#L249)
+[toastiebun.d.ts:249](https://github.com/IsCoffeeTho/toastiebun/blob/2a4a9dfe71f6b4b508a686f394f3b73f65ab82ad/src/toastiebun.d.ts#L249)
