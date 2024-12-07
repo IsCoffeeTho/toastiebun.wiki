@@ -24,7 +24,7 @@ locals: object;
 
 #### Defined in
 
-[response.ts:24](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/response.ts#L24)
+[response.ts:24](https://github.com/IsCoffeeTho/toastiebun/blob/55de4ede4f0313b3bb6d29e4c4aa3cc9dac51780/src/response.ts#L24)
 
 ## Accessors
 
@@ -42,7 +42,7 @@ get app(): server
 
 #### Defined in
 
-[response.ts:36](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/response.ts#L36)
+[response.ts:36](https://github.com/IsCoffeeTho/toastiebun/blob/55de4ede4f0313b3bb6d29e4c4aa3cc9dac51780/src/response.ts#L36)
 
 ***
 
@@ -60,7 +60,7 @@ get headerSent(): boolean
 
 #### Defined in
 
-[response.ts:40](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/response.ts#L40)
+[response.ts:40](https://github.com/IsCoffeeTho/toastiebun/blob/55de4ede4f0313b3bb6d29e4c4aa3cc9dac51780/src/response.ts#L40)
 
 ***
 
@@ -84,7 +84,7 @@ re implement for a more robust response build system
 
 #### Defined in
 
-[response.ts:254](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/response.ts#L254)
+[response.ts:254](https://github.com/IsCoffeeTho/toastiebun/blob/55de4ede4f0313b3bb6d29e4c4aa3cc9dac51780/src/response.ts#L254)
 
 ## Methods
 
@@ -106,7 +106,7 @@ get(field): null | string[]
 
 #### Defined in
 
-[response.ts:42](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/response.ts#L42)
+[response.ts:42](https://github.com/IsCoffeeTho/toastiebun/blob/55de4ede4f0313b3bb6d29e4c4aa3cc9dac51780/src/response.ts#L42)
 
 ***
 
@@ -132,7 +132,7 @@ append(field, value?): response
 
 #### Defined in
 
-[response.ts:48](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/response.ts#L48)
+[response.ts:48](https://github.com/IsCoffeeTho/toastiebun/blob/55de4ede4f0313b3bb6d29e4c4aa3cc9dac51780/src/response.ts#L48)
 
 ***
 
@@ -165,7 +165,7 @@ cookie(
 
 #### Defined in
 
-[response.ts:62](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/response.ts#L62)
+[response.ts:62](https://github.com/IsCoffeeTho/toastiebun/blob/55de4ede4f0313b3bb6d29e4c4aa3cc9dac51780/src/response.ts#L62)
 
 ***
 
@@ -187,7 +187,7 @@ clearCookie(name): response
 
 #### Defined in
 
-[response.ts:101](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/response.ts#L101)
+[response.ts:101](https://github.com/IsCoffeeTho/toastiebun/blob/55de4ede4f0313b3bb6d29e4c4aa3cc9dac51780/src/response.ts#L101)
 
 ***
 
@@ -203,7 +203,7 @@ markNoCache(): response
 
 #### Defined in
 
-[response.ts:110](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/response.ts#L110)
+[response.ts:110](https://github.com/IsCoffeeTho/toastiebun/blob/55de4ede4f0313b3bb6d29e4c4aa3cc9dac51780/src/response.ts#L110)
 
 ***
 
@@ -225,7 +225,7 @@ status(code): response
 
 #### Defined in
 
-[response.ts:117](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/response.ts#L117)
+[response.ts:117](https://github.com/IsCoffeeTho/toastiebun/blob/55de4ede4f0313b3bb6d29e4c4aa3cc9dac51780/src/response.ts#L117)
 
 ***
 
@@ -241,7 +241,7 @@ end(): boolean
 
 #### Defined in
 
-[response.ts:124](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/response.ts#L124)
+[response.ts:124](https://github.com/IsCoffeeTho/toastiebun/blob/55de4ede4f0313b3bb6d29e4c4aa3cc9dac51780/src/response.ts#L124)
 
 ***
 
@@ -263,7 +263,7 @@ send(body): boolean
 
 #### Defined in
 
-[response.ts:131](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/response.ts#L131)
+[response.ts:131](https://github.com/IsCoffeeTho/toastiebun/blob/55de4ede4f0313b3bb6d29e4c4aa3cc9dac51780/src/response.ts#L131)
 
 ***
 
@@ -289,7 +289,7 @@ sendStatic(path, errorCallback?): boolean
 
 #### Defined in
 
-[response.ts:156](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/response.ts#L156)
+[response.ts:156](https://github.com/IsCoffeeTho/toastiebun/blob/55de4ede4f0313b3bb6d29e4c4aa3cc9dac51780/src/response.ts#L156)
 
 ***
 
@@ -315,7 +315,7 @@ sendFile(path, errorCallback?): boolean
 
 #### Defined in
 
-[response.ts:173](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/response.ts#L173)
+[response.ts:173](https://github.com/IsCoffeeTho/toastiebun/blob/55de4ede4f0313b3bb6d29e4c4aa3cc9dac51780/src/response.ts#L173)
 
 ***
 
@@ -337,7 +337,7 @@ type(type): response
 
 #### Defined in
 
-[response.ts:202](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/response.ts#L202)
+[response.ts:202](https://github.com/IsCoffeeTho/toastiebun/blob/55de4ede4f0313b3bb6d29e4c4aa3cc9dac51780/src/response.ts#L202)
 
 ***
 
@@ -363,4 +363,4 @@ redirect(path, errorCallback?): boolean
 
 #### Defined in
 
-[response.ts:232](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/response.ts#L232)
+[response.ts:232](https://github.com/IsCoffeeTho/toastiebun/blob/55de4ede4f0313b3bb6d29e4c4aa3cc9dac51780/src/response.ts#L232)

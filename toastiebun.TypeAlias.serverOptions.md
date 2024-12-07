@@ -32,4 +32,4 @@ cert: BunFile;
 
 ## Defined in
 
-[toastiebun.d.ts:223](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/toastiebun.d.ts#L223)
+[toastiebun.d.ts:223](https://github.com/IsCoffeeTho/toastiebun/blob/55de4ede4f0313b3bb6d29e4c4aa3cc9dac51780/src/toastiebun.d.ts#L223)

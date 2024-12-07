@@ -20,7 +20,7 @@ new websocket(): websocket
 
 #### Defined in
 
-[websocket.ts:8](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/websocket.ts#L8)
+[websocket.ts:8](https://github.com/IsCoffeeTho/toastiebun/blob/55de4ede4f0313b3bb6d29e4c4aa3cc9dac51780/src/websocket.ts#L8)
 
 ## Accessors
 
@@ -44,7 +44,7 @@ set baseWS(ws): void
 
 #### Defined in
 
-[websocket.ts:13](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/websocket.ts#L13)
+[websocket.ts:13](https://github.com/IsCoffeeTho/toastiebun/blob/55de4ede4f0313b3bb6d29e4c4aa3cc9dac51780/src/websocket.ts#L13)
 
 ## Methods
 
@@ -74,7 +74,7 @@ on<ev>(event, fn): EventEmitter<DefaultEventMap>
 
 #### Defined in
 
-[websocket.ts:18](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/websocket.ts#L18)
+[websocket.ts:18](https://github.com/IsCoffeeTho/toastiebun/blob/55de4ede4f0313b3bb6d29e4c4aa3cc9dac51780/src/websocket.ts#L18)
 
 ***
 
@@ -104,7 +104,7 @@ once<ev>(event, fn): EventEmitter<DefaultEventMap>
 
 #### Defined in
 
-[websocket.ts:19](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/websocket.ts#L19)
+[websocket.ts:19](https://github.com/IsCoffeeTho/toastiebun/blob/55de4ede4f0313b3bb6d29e4c4aa3cc9dac51780/src/websocket.ts#L19)
 
 ***
 
@@ -134,7 +134,7 @@ emit<ev>(event, ...args): boolean
 
 #### Defined in
 
-[websocket.ts:20](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/websocket.ts#L20)
+[websocket.ts:20](https://github.com/IsCoffeeTho/toastiebun/blob/55de4ede4f0313b3bb6d29e4c4aa3cc9dac51780/src/websocket.ts#L20)
 
 ***
 
@@ -160,7 +160,7 @@ send(m, compressed): boolean
 
 #### Defined in
 
-[websocket.ts:22](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/websocket.ts#L22)
+[websocket.ts:22](https://github.com/IsCoffeeTho/toastiebun/blob/55de4ede4f0313b3bb6d29e4c4aa3cc9dac51780/src/websocket.ts#L22)
 
 ***
 
@@ -178,7 +178,7 @@ close(): void
 
 ##### Defined in
 
-[websocket.ts:29](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/websocket.ts#L29)
+[websocket.ts:29](https://github.com/IsCoffeeTho/toastiebun/blob/55de4ede4f0313b3bb6d29e4c4aa3cc9dac51780/src/websocket.ts#L29)
 
 #### Call Signature
 
@@ -198,7 +198,7 @@ close(reason?): void
 
 ##### Defined in
 
-[websocket.ts:30](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/websocket.ts#L30)
+[websocket.ts:30](https://github.com/IsCoffeeTho/toastiebun/blob/55de4ede4f0313b3bb6d29e4c4aa3cc9dac51780/src/websocket.ts#L30)
 
 #### Call Signature
 
@@ -218,7 +218,7 @@ close(code?): void
 
 ##### Defined in
 
-[websocket.ts:31](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/websocket.ts#L31)
+[websocket.ts:31](https://github.com/IsCoffeeTho/toastiebun/blob/55de4ede4f0313b3bb6d29e4c4aa3cc9dac51780/src/websocket.ts#L31)
 
 #### Call Signature
 
@@ -242,4 +242,4 @@ close(code?, reason?): void
 
 ##### Defined in
 
-[websocket.ts:32](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/websocket.ts#L32)
+[websocket.ts:32](https://github.com/IsCoffeeTho/toastiebun/blob/55de4ede4f0313b3bb6d29e4c4aa3cc9dac51780/src/websocket.ts#L32)

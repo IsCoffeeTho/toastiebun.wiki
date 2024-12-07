@@ -46,4 +46,4 @@ The callback function to call the next Handler (if any).
 
 ## Defined in
 
-[toastiebun.d.ts:91](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/toastiebun.d.ts#L91)
+[toastiebun.d.ts:91](https://github.com/IsCoffeeTho/toastiebun/blob/55de4ede4f0313b3bb6d29e4c4aa3cc9dac51780/src/toastiebun.d.ts#L91)
