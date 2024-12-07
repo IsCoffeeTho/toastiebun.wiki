@@ -23,7 +23,7 @@ the parent path that caused the handle to capture will be available here.
 
 #### Defined in
 
-[request.ts:23](https://github.com/IsCoffeeTho/toastiebun/blob/931d21d4e5818d95036509f892e73c4c1fd75bc0/src/request.ts#L23)
+[request.ts:23](https://github.com/IsCoffeeTho/toastiebun/blob/daab5eda2d50c276b4a169baa77885328391ecf9/src/request.ts#L23)
 
 ***
 
@@ -41,7 +41,7 @@ Provides the current path of the request.
 
 #### Defined in
 
-[request.ts:30](https://github.com/IsCoffeeTho/toastiebun/blob/931d21d4e5818d95036509f892e73c4c1fd75bc0/src/request.ts#L30)
+[request.ts:30](https://github.com/IsCoffeeTho/toastiebun/blob/daab5eda2d50c276b4a169baa77885328391ecf9/src/request.ts#L30)
 
 ***
 
@@ -57,7 +57,7 @@ write info
 
 #### Defined in
 
-[request.ts:35](https://github.com/IsCoffeeTho/toastiebun/blob/931d21d4e5818d95036509f892e73c4c1fd75bc0/src/request.ts#L35)
+[request.ts:35](https://github.com/IsCoffeeTho/toastiebun/blob/daab5eda2d50c276b4a169baa77885328391ecf9/src/request.ts#L35)
 
 ***
 
@@ -71,7 +71,7 @@ Represents a list of all the routes that "caught" the request before this handle
 
 #### Defined in
 
-[request.ts:40](https://github.com/IsCoffeeTho/toastiebun/blob/931d21d4e5818d95036509f892e73c4c1fd75bc0/src/request.ts#L40)
+[request.ts:40](https://github.com/IsCoffeeTho/toastiebun/blob/daab5eda2d50c276b4a169baa77885328391ecf9/src/request.ts#L40)
 
 ***
 
@@ -97,7 +97,7 @@ Search parameters of the request (if any)
 
 #### Defined in
 
-[request.ts:56](https://github.com/IsCoffeeTho/toastiebun/blob/931d21d4e5818d95036509f892e73c4c1fd75bc0/src/request.ts#L56)
+[request.ts:56](https://github.com/IsCoffeeTho/toastiebun/blob/daab5eda2d50c276b4a169baa77885328391ecf9/src/request.ts#L56)
 
 ***
 
@@ -122,7 +122,7 @@ Search query of the request (if any)
 
 #### Defined in
 
-[request.ts:70](https://github.com/IsCoffeeTho/toastiebun/blob/931d21d4e5818d95036509f892e73c4c1fd75bc0/src/request.ts#L70)
+[request.ts:70](https://github.com/IsCoffeeTho/toastiebun/blob/daab5eda2d50c276b4a169baa77885328391ecf9/src/request.ts#L70)
 
 ***
 
@@ -138,7 +138,7 @@ write info
 
 #### Defined in
 
-[request.ts:75](https://github.com/IsCoffeeTho/toastiebun/blob/931d21d4e5818d95036509f892e73c4c1fd75bc0/src/request.ts#L75)
+[request.ts:75](https://github.com/IsCoffeeTho/toastiebun/blob/daab5eda2d50c276b4a169baa77885328391ecf9/src/request.ts#L75)
 
 ***
 
@@ -153,7 +153,7 @@ Provided hostname of the request. Not garunteed to be accurate, but is provided 
 
 #### Defined in
 
-[request.ts:81](https://github.com/IsCoffeeTho/toastiebun/blob/931d21d4e5818d95036509f892e73c4c1fd75bc0/src/request.ts#L81)
+[request.ts:81](https://github.com/IsCoffeeTho/toastiebun/blob/daab5eda2d50c276b4a169baa77885328391ecf9/src/request.ts#L81)
 
 ***
 
@@ -167,7 +167,7 @@ Request persistent data for developers to manipulate and keep track of.
 
 #### Defined in
 
-[request.ts:86](https://github.com/IsCoffeeTho/toastiebun/blob/931d21d4e5818d95036509f892e73c4c1fd75bc0/src/request.ts#L86)
+[request.ts:86](https://github.com/IsCoffeeTho/toastiebun/blob/daab5eda2d50c276b4a169baa77885328391ecf9/src/request.ts#L86)
 
 ## Accessors
 
@@ -188,7 +188,7 @@ HTTP Headers of the request.
 
 #### Defined in
 
-[request.ts:124](https://github.com/IsCoffeeTho/toastiebun/blob/931d21d4e5818d95036509f892e73c4c1fd75bc0/src/request.ts#L124)
+[request.ts:124](https://github.com/IsCoffeeTho/toastiebun/blob/daab5eda2d50c276b4a169baa77885328391ecf9/src/request.ts#L124)
 
 ***
 
@@ -208,7 +208,7 @@ HTTP Method of the request.
 
 #### Defined in
 
-[request.ts:129](https://github.com/IsCoffeeTho/toastiebun/blob/931d21d4e5818d95036509f892e73c4c1fd75bc0/src/request.ts#L129)
+[request.ts:129](https://github.com/IsCoffeeTho/toastiebun/blob/daab5eda2d50c276b4a169baa77885328391ecf9/src/request.ts#L129)
 
 ***
 
@@ -228,7 +228,7 @@ Internet Protocal Address of the request.
 
 #### Defined in
 
-[request.ts:135](https://github.com/IsCoffeeTho/toastiebun/blob/931d21d4e5818d95036509f892e73c4c1fd75bc0/src/request.ts#L135)
+[request.ts:135](https://github.com/IsCoffeeTho/toastiebun/blob/daab5eda2d50c276b4a169baa77885328391ecf9/src/request.ts#L135)
 
 ***
 
@@ -252,7 +252,7 @@ Represents the toastiebun [server](../wiki/Class.server) that is serving the req
 
 #### Defined in
 
-[request.ts:141](https://github.com/IsCoffeeTho/toastiebun/blob/931d21d4e5818d95036509f892e73c4c1fd75bc0/src/request.ts#L141)
+[request.ts:141](https://github.com/IsCoffeeTho/toastiebun/blob/daab5eda2d50c276b4a169baa77885328391ecf9/src/request.ts#L141)
 
 ***
 
@@ -282,7 +282,7 @@ the HTTP/1.1 Caching Specification [https://tools.ietf.org/html/rfc7234](https:/
 
 #### Defined in
 
-[request.ts:153](https://github.com/IsCoffeeTho/toastiebun/blob/931d21d4e5818d95036509f892e73c4c1fd75bc0/src/request.ts#L153)
+[request.ts:153](https://github.com/IsCoffeeTho/toastiebun/blob/daab5eda2d50c276b4a169baa77885328391ecf9/src/request.ts#L153)
 
 ***
 
@@ -312,7 +312,7 @@ the HTTP/1.1 Caching Specification [https://tools.ietf.org/html/rfc7234](https:/
 
 #### Defined in
 
-[request.ts:165](https://github.com/IsCoffeeTho/toastiebun/blob/931d21d4e5818d95036509f892e73c4c1fd75bc0/src/request.ts#L165)
+[request.ts:165](https://github.com/IsCoffeeTho/toastiebun/blob/daab5eda2d50c276b4a169baa77885328391ecf9/src/request.ts#L165)
 
 ## Methods
 
@@ -337,7 +337,7 @@ console.log(body);
 
 #### Defined in
 
-[request.ts:174](https://github.com/IsCoffeeTho/toastiebun/blob/931d21d4e5818d95036509f892e73c4c1fd75bc0/src/request.ts#L174)
+[request.ts:174](https://github.com/IsCoffeeTho/toastiebun/blob/daab5eda2d50c276b4a169baa77885328391ecf9/src/request.ts#L174)
 
 ***
 
@@ -362,7 +362,7 @@ console.log(json);
 
 #### Defined in
 
-[request.ts:185](https://github.com/IsCoffeeTho/toastiebun/blob/931d21d4e5818d95036509f892e73c4c1fd75bc0/src/request.ts#L185)
+[request.ts:185](https://github.com/IsCoffeeTho/toastiebun/blob/daab5eda2d50c276b4a169baa77885328391ecf9/src/request.ts#L185)
 
 ***
 
@@ -382,4 +382,4 @@ write info
 
 #### Defined in
 
-[request.ts:192](https://github.com/IsCoffeeTho/toastiebun/blob/931d21d4e5818d95036509f892e73c4c1fd75bc0/src/request.ts#L192)
+[request.ts:192](https://github.com/IsCoffeeTho/toastiebun/blob/daab5eda2d50c276b4a169baa77885328391ecf9/src/request.ts#L192)
