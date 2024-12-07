@@ -1,4 +1,4 @@
-[**toastiebun**](../wiki/Home) • **Docs**
+[**toastiebun**](../wiki/Home)
 
 ***
 
@@ -10,7 +10,7 @@
 type nextFn: () => any;
 ```
 
-Anonymous function that can not be manipulated
+Simple Function type to be used in the `next()` system.
 
 ## Returns
 
@@ -22,4 +22,4 @@ Anonymous function that can not be manipulated
 
 ## Defined in
 
-[toastiebun.d.ts:73](https://github.com/IsCoffeeTho/toastiebun/blob/4ace8517997ac40f4f6215c78c49370de24e1ea4/src/toastiebun.d.ts#L73)
+[toastiebun.d.ts:75](https://github.com/IsCoffeeTho/toastiebun/blob/f7f87c3dec39ad2b511687730fb65712959ae79b/src/toastiebun.d.ts#L75)

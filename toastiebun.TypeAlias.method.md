@@ -1,4 +1,4 @@
-[**toastiebun**](../wiki/Home) • **Docs**
+[**toastiebun**](../wiki/Home)
 
 ***
 
@@ -31,4 +31,4 @@ purposely omitted from the Library due to them already being handled
 
 ## Defined in
 
-[toastiebun.d.ts:64](https://github.com/IsCoffeeTho/toastiebun/blob/4ace8517997ac40f4f6215c78c49370de24e1ea4/src/toastiebun.d.ts#L64)
+[toastiebun.d.ts:65](https://github.com/IsCoffeeTho/toastiebun/blob/f7f87c3dec39ad2b511687730fb65712959ae79b/src/toastiebun.d.ts#L65)

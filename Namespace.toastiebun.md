@@ -1,4 +1,4 @@
-[**toastiebun**](../wiki/Home) • **Docs**
+[**toastiebun**](../wiki/Home)
 
 ***
 

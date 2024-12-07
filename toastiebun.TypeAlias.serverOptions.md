@@ -1,4 +1,4 @@
-[**toastiebun**](../wiki/Home) • **Docs**
+[**toastiebun**](../wiki/Home)
 
 ***
 
@@ -18,13 +18,13 @@ type serverOptions: object;
 optional tls: object;
 ```
 
-### tls.key
+#### tls.key
 
 ```ts
 key: BunFile;
 ```
 
-### tls.cert
+#### tls.cert
 
 ```ts
 cert: BunFile;
@@ -32,4 +32,4 @@ cert: BunFile;
 
 ## Defined in
 
-[toastiebun.d.ts:221](https://github.com/IsCoffeeTho/toastiebun/blob/4ace8517997ac40f4f6215c78c49370de24e1ea4/src/toastiebun.d.ts#L221)
+[toastiebun.d.ts:223](https://github.com/IsCoffeeTho/toastiebun/blob/f7f87c3dec39ad2b511687730fb65712959ae79b/src/toastiebun.d.ts#L223)

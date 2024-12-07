@@ -1,5 +1,9 @@
 ## API
 
+### Documents
+
+- [Getting Started](../wiki/Document.Getting-Started)
+
 ### Namespaces
 
 - [toastiebun](../wiki/Namespace.toastiebun)

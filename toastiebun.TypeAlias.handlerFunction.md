@@ -1,4 +1,4 @@
-[**toastiebun**](../wiki/Home) • **Docs**
+[**toastiebun**](../wiki/Home)
 
 ***
 
@@ -18,15 +18,21 @@ the next handler in the stack `next()`.
 
 ## Parameters
 
-• **req**: [`request`](../wiki/Class.request)
+### req
+
+[`request`](../wiki/Class.request)
 
 The HTTP request object.
 
-• **res**: [`response`](../wiki/Class.response)
+### res
+
+[`response`](../wiki/Class.response)
 
 The HTTP response object to modify.
 
-• **next**: [`nextFn`](../wiki/toastiebun.TypeAlias.nextFn)
+### next
+
+[`nextFn`](../wiki/toastiebun.TypeAlias.nextFn)
 
 The callback function to call the next Handler (if any).
 
@@ -40,4 +46,4 @@ The callback function to call the next Handler (if any).
 
 ## Defined in
 
-[toastiebun.d.ts:89](https://github.com/IsCoffeeTho/toastiebun/blob/4ace8517997ac40f4f6215c78c49370de24e1ea4/src/toastiebun.d.ts#L89)
+[toastiebun.d.ts:91](https://github.com/IsCoffeeTho/toastiebun/blob/f7f87c3dec39ad2b511687730fb65712959ae79b/src/toastiebun.d.ts#L91)

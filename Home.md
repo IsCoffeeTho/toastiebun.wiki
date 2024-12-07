@@ -1,4 +1,4 @@
-**toastiebun** • [**Docs**](../wiki/globals)
+**toastiebun**
 
 ***
 

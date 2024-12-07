@@ -1,8 +1,12 @@
-[**toastiebun**](../wiki/Home) • **Docs**
+[**toastiebun**](../wiki/Home)
 
 ***
 
 # toastiebun
+
+## Documents
+
+- [Getting Started](../wiki/Document.Getting-Started)
 
 ## Namespaces
 

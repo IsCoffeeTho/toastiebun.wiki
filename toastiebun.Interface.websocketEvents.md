@@ -1,4 +1,4 @@
-[**toastiebun**](../wiki/Home) • **Docs**
+[**toastiebun**](../wiki/Home)
 
 ***
 
@@ -16,7 +16,7 @@ data: [Buffer];
 
 #### Defined in
 
-[toastiebun.d.ts:243](https://github.com/IsCoffeeTho/toastiebun/blob/4ace8517997ac40f4f6215c78c49370de24e1ea4/src/toastiebun.d.ts#L243)
+[toastiebun.d.ts:245](https://github.com/IsCoffeeTho/toastiebun/blob/f7f87c3dec39ad2b511687730fb65712959ae79b/src/toastiebun.d.ts#L245)
 
 ***
 
@@ -28,7 +28,7 @@ close: [number, string];
 
 #### Defined in
 
-[toastiebun.d.ts:244](https://github.com/IsCoffeeTho/toastiebun/blob/4ace8517997ac40f4f6215c78c49370de24e1ea4/src/toastiebun.d.ts#L244)
+[toastiebun.d.ts:246](https://github.com/IsCoffeeTho/toastiebun/blob/f7f87c3dec39ad2b511687730fb65712959ae79b/src/toastiebun.d.ts#L246)
 
 ***
 
@@ -40,4 +40,4 @@ error: [Error];
 
 #### Defined in
 
-[toastiebun.d.ts:245](https://github.com/IsCoffeeTho/toastiebun/blob/4ace8517997ac40f4f6215c78c49370de24e1ea4/src/toastiebun.d.ts#L245)
+[toastiebun.d.ts:247](https://github.com/IsCoffeeTho/toastiebun/blob/f7f87c3dec39ad2b511687730fb65712959ae79b/src/toastiebun.d.ts#L247)

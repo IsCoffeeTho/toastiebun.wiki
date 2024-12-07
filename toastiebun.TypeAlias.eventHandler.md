@@ -1,4 +1,4 @@
-[**toastiebun**](../wiki/Home) • **Docs**
+[**toastiebun**](../wiki/Home)
 
 ***
 
@@ -20,9 +20,13 @@ type eventHandler<events>: <ev>(eventName, fn) => any;
 
 ## Parameters
 
-• **eventName**: `ev`
+### eventName
 
-• **fn**
+`ev`
+
+### fn
+
+(...`args`) => `any`
 
 ## Returns
 
@@ -30,4 +34,4 @@ type eventHandler<events>: <ev>(eventName, fn) => any;
 
 ## Defined in
 
-[toastiebun.d.ts:249](https://github.com/IsCoffeeTho/toastiebun/blob/4ace8517997ac40f4f6215c78c49370de24e1ea4/src/toastiebun.d.ts#L249)
+[toastiebun.d.ts:251](https://github.com/IsCoffeeTho/toastiebun/blob/f7f87c3dec39ad2b511687730fb65712959ae79b/src/toastiebun.d.ts#L251)
