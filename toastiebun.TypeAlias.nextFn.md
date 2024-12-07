@@ -22,4 +22,4 @@ Simple Function type to be used in the `next()` system.
 
 ## Defined in
 
-[toastiebun.d.ts:75](https://github.com/IsCoffeeTho/toastiebun/blob/f7f87c3dec39ad2b511687730fb65712959ae79b/src/toastiebun.d.ts#L75)
+[toastiebun.d.ts:75](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/toastiebun.d.ts#L75)

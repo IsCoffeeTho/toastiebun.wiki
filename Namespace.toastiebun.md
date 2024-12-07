@@ -24,4 +24,3 @@
 - [websocketHandler](../wiki/toastiebun.TypeAlias.websocketHandler)
 - [serverOptions](../wiki/toastiebun.TypeAlias.serverOptions)
 - [cookieOptions](../wiki/toastiebun.TypeAlias.cookieOptions)
-- [eventHandler](../wiki/toastiebun.TypeAlias.eventHandler)

@@ -40,7 +40,7 @@ app.listen("::1", 3000, () => {
 
 #### Defined in
 
-[server.ts:34](https://github.com/IsCoffeeTho/toastiebun/blob/f7f87c3dec39ad2b511687730fb65712959ae79b/src/server.ts#L34)
+[server.ts:34](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/server.ts#L34)
 
 ## Properties
 
@@ -54,7 +54,7 @@ Hostname of the server, once bound
 
 #### Defined in
 
-[server.ts:18](https://github.com/IsCoffeeTho/toastiebun/blob/f7f87c3dec39ad2b511687730fb65712959ae79b/src/server.ts#L18)
+[server.ts:18](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/server.ts#L18)
 
 ***
 
@@ -68,7 +68,7 @@ Port of the server, once bound
 
 #### Defined in
 
-[server.ts:20](https://github.com/IsCoffeeTho/toastiebun/blob/f7f87c3dec39ad2b511687730fb65712959ae79b/src/server.ts#L20)
+[server.ts:20](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/server.ts#L20)
 
 ## Methods
 
@@ -96,7 +96,7 @@ Hooks middleware on server.
 
 ##### Defined in
 
-[server.ts:39](https://github.com/IsCoffeeTho/toastiebun/blob/f7f87c3dec39ad2b511687730fb65712959ae79b/src/server.ts#L39)
+[server.ts:39](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/server.ts#L39)
 
 #### Call Signature
 
@@ -122,7 +122,7 @@ Hooks middleware on path.
 
 ##### Defined in
 
-[server.ts:41](https://github.com/IsCoffeeTho/toastiebun/blob/f7f87c3dec39ad2b511687730fb65712959ae79b/src/server.ts#L41)
+[server.ts:41](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/server.ts#L41)
 
 ***
 
@@ -148,7 +148,7 @@ all(path, fn): server
 
 #### Defined in
 
-[server.ts:68](https://github.com/IsCoffeeTho/toastiebun/blob/f7f87c3dec39ad2b511687730fb65712959ae79b/src/server.ts#L68)
+[server.ts:68](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/server.ts#L68)
 
 ***
 
@@ -174,7 +174,7 @@ get(path, fn): server
 
 #### Defined in
 
-[server.ts:69](https://github.com/IsCoffeeTho/toastiebun/blob/f7f87c3dec39ad2b511687730fb65712959ae79b/src/server.ts#L69)
+[server.ts:69](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/server.ts#L69)
 
 ***
 
@@ -200,7 +200,7 @@ put(path, fn): server
 
 #### Defined in
 
-[server.ts:70](https://github.com/IsCoffeeTho/toastiebun/blob/f7f87c3dec39ad2b511687730fb65712959ae79b/src/server.ts#L70)
+[server.ts:70](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/server.ts#L70)
 
 ***
 
@@ -226,7 +226,7 @@ post(path, fn): server
 
 #### Defined in
 
-[server.ts:71](https://github.com/IsCoffeeTho/toastiebun/blob/f7f87c3dec39ad2b511687730fb65712959ae79b/src/server.ts#L71)
+[server.ts:71](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/server.ts#L71)
 
 ***
 
@@ -252,7 +252,7 @@ patch(path, fn): server
 
 #### Defined in
 
-[server.ts:72](https://github.com/IsCoffeeTho/toastiebun/blob/f7f87c3dec39ad2b511687730fb65712959ae79b/src/server.ts#L72)
+[server.ts:72](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/server.ts#L72)
 
 ***
 
@@ -278,7 +278,7 @@ delete(path, fn): server
 
 #### Defined in
 
-[server.ts:73](https://github.com/IsCoffeeTho/toastiebun/blob/f7f87c3dec39ad2b511687730fb65712959ae79b/src/server.ts#L73)
+[server.ts:73](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/server.ts#L73)
 
 ***
 
@@ -304,7 +304,7 @@ websocket(path, fn): server
 
 #### Defined in
 
-[server.ts:74](https://github.com/IsCoffeeTho/toastiebun/blob/f7f87c3dec39ad2b511687730fb65712959ae79b/src/server.ts#L74)
+[server.ts:74](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/server.ts#L74)
 
 ***
 
@@ -343,4 +343,4 @@ Hooks server to an Address and Port
 
 #### Defined in
 
-[server.ts:168](https://github.com/IsCoffeeTho/toastiebun/blob/f7f87c3dec39ad2b511687730fb65712959ae79b/src/server.ts#L168)
+[server.ts:168](https://github.com/IsCoffeeTho/toastiebun/blob/8af8f30f30b122a50564bfbac69b25391ccaaa67/src/server.ts#L168)
