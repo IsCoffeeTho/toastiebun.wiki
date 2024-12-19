@@ -7,7 +7,7 @@
 # Type Alias: websocketHandler()
 
 ```ts
-type websocketHandler: (ws) => void;
+type websocketHandler = (ws) => void;
 ```
 
 WebSocket Handler Function

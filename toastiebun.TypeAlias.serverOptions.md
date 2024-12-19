@@ -7,7 +7,7 @@
 # Type Alias: serverOptions
 
 ```ts
-type serverOptions: object;
+type serverOptions = object;
 ```
 
 ## Type declaration

@@ -7,12 +7,7 @@
 # Type Alias: method
 
 ```ts
-type method: 
-  | "GET"
-  | "POST"
-  | "PUT"
-  | "PATCH"
-  | "DELETE";
+type method = "GET" | "POST" | "PUT" | "PATCH" | "DELETE";
 ```
 
 Represents HTTP methods commonly used in web development, including a catch all `"*"` and a `"MIDDLEWARE"` indicator

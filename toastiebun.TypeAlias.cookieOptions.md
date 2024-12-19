@@ -7,7 +7,7 @@
 # Type Alias: cookieOptions
 
 ```ts
-type cookieOptions: object;
+type cookieOptions = object;
 ```
 
 ## Type declaration
@@ -57,14 +57,7 @@ optional signed: boolean;
 ### sameSite?
 
 ```ts
-optional sameSite: 
-  | boolean
-  | "strict"
-  | "Strict"
-  | "lax"
-  | "Lax"
-  | "none"
-  | "None";
+optional sameSite: boolean | "strict" | "Strict" | "lax" | "Lax" | "none" | "None";
 ```
 
 ## Defined in

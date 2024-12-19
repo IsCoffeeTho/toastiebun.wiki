@@ -7,7 +7,7 @@
 # Type Alias: handlerFunction()
 
 ```ts
-type handlerFunction: (req, res, next) => any;
+type handlerFunction = (req, res, next) => any;
 ```
 
 HTTP Handler Function

@@ -7,7 +7,7 @@
 # Type Alias: nextFn()
 
 ```ts
-type nextFn: () => any;
+type nextFn = () => any;
 ```
 
 Simple Function type to be used in the `next()` system.
