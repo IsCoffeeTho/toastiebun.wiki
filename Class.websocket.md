@@ -51,7 +51,7 @@ set baseWS(ws): void
 ### on()
 
 ```ts
-on<ev>(event, fn): EventEmitter<DefaultEventMap>
+on<ev>(event, fn): EventEmitter
 ```
 
 #### Type Parameters
@@ -70,7 +70,7 @@ on<ev>(event, fn): EventEmitter<DefaultEventMap>
 
 #### Returns
 
-`EventEmitter`\<`DefaultEventMap`\>
+`EventEmitter`
 
 #### Defined in
 
@@ -81,7 +81,7 @@ on<ev>(event, fn): EventEmitter<DefaultEventMap>
 ### once()
 
 ```ts
-once<ev>(event, fn): EventEmitter<DefaultEventMap>
+once<ev>(event, fn): EventEmitter
 ```
 
 #### Type Parameters
@@ -100,7 +100,7 @@ once<ev>(event, fn): EventEmitter<DefaultEventMap>
 
 #### Returns
 
-`EventEmitter`\<`DefaultEventMap`\>
+`EventEmitter`
 
 #### Defined in
 
