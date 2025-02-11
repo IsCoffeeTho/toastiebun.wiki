@@ -10,6 +10,8 @@
 type cookieOptions = object;
 ```
 
+Defined in: [toastiebun.d.ts:230](https://github.com/IsCoffeeTho/toastiebun/blob/5febafe9a4d16590b784bb96dfe829354c29c78d/src/toastiebun.d.ts#L230)
+
 ## Type declaration
 
 ### domain?
@@ -59,7 +61,3 @@ optional signed: boolean;
 ```ts
 optional sameSite: boolean | "strict" | "Strict" | "lax" | "Lax" | "none" | "None";
 ```
-
-## Defined in
-
-[toastiebun.d.ts:230](https://github.com/IsCoffeeTho/toastiebun/blob/daab5eda2d50c276b4a169baa77885328391ecf9/src/toastiebun.d.ts#L230)

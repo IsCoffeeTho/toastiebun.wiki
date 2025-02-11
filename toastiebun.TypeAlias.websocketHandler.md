@@ -10,6 +10,8 @@
 type websocketHandler = (ws) => void;
 ```
 
+Defined in: [toastiebun.d.ts:101](https://github.com/IsCoffeeTho/toastiebun/blob/5febafe9a4d16590b784bb96dfe829354c29c78d/src/toastiebun.d.ts#L101)
+
 WebSocket Handler Function
 
 A handler function that creates and supplies a websocket to hook on for ws requests.
@@ -25,7 +27,3 @@ The Websocket to hook.
 ## Returns
 
 `void`
-
-## Defined in
-
-[toastiebun.d.ts:101](https://github.com/IsCoffeeTho/toastiebun/blob/daab5eda2d50c276b4a169baa77885328391ecf9/src/toastiebun.d.ts#L101)

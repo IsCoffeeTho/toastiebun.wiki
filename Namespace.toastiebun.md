@@ -6,17 +6,15 @@
 
 # toastiebun
 
-## Index
-
-### Enumerations
+## Enumerations
 
 - [HTTPStatus](../wiki/toastiebun.Enumeration.HTTPStatus)
 
-### Interfaces
+## Interfaces
 
 - [websocketEvents](../wiki/toastiebun.Interface.websocketEvents)
 
-### Type Aliases
+## Type Aliases
 
 - [method](../wiki/toastiebun.TypeAlias.method)
 - [nextFn](../wiki/toastiebun.TypeAlias.nextFn)

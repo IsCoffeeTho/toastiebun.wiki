@@ -10,6 +10,8 @@
 type handlerFunction = (req, res, next) => any;
 ```
 
+Defined in: [toastiebun.d.ts:91](https://github.com/IsCoffeeTho/toastiebun/blob/5febafe9a4d16590b784bb96dfe829354c29c78d/src/toastiebun.d.ts#L91)
+
 HTTP Handler Function
 
 A handler function that modifies requests and responses as HTTP requests come in.
@@ -43,7 +45,3 @@ The callback function to call the next Handler (if any).
 ## See
 
 [server.all](../wiki/Class.server#all)
-
-## Defined in
-
-[toastiebun.d.ts:91](https://github.com/IsCoffeeTho/toastiebun/blob/daab5eda2d50c276b4a169baa77885328391ecf9/src/toastiebun.d.ts#L91)

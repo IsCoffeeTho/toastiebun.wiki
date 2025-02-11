@@ -10,6 +10,8 @@
 type method = "GET" | "POST" | "PUT" | "PATCH" | "DELETE";
 ```
 
+Defined in: [toastiebun.d.ts:65](https://github.com/IsCoffeeTho/toastiebun/blob/5febafe9a4d16590b784bb96dfe829354c29c78d/src/toastiebun.d.ts#L65)
+
 Represents HTTP methods commonly used in web development, including a catch all `"*"` and a `"MIDDLEWARE"` indicator
 to express special handling
 
@@ -23,7 +25,3 @@ The `method` type represents standard HTTP methods as strings, such as:
 ## Note for Development
 You may notice the missing `HEAD`, `TRACE`, `CONNECTION` and `OPTIONS` methods. These methods are
 purposely omitted from the Library due to them already being handled
-
-## Defined in
-
-[toastiebun.d.ts:65](https://github.com/IsCoffeeTho/toastiebun/blob/daab5eda2d50c276b4a169baa77885328391ecf9/src/toastiebun.d.ts#L65)

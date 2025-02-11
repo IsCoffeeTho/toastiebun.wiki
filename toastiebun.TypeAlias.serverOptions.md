@@ -10,6 +10,8 @@
 type serverOptions = object;
 ```
 
+Defined in: [toastiebun.d.ts:223](https://github.com/IsCoffeeTho/toastiebun/blob/5febafe9a4d16590b784bb96dfe829354c29c78d/src/toastiebun.d.ts#L223)
+
 ## Type declaration
 
 ### tls?
@@ -29,7 +31,3 @@ key: BunFile;
 ```ts
 cert: BunFile;
 ```
-
-## Defined in
-
-[toastiebun.d.ts:223](https://github.com/IsCoffeeTho/toastiebun/blob/daab5eda2d50c276b4a169baa77885328391ecf9/src/toastiebun.d.ts#L223)
