@@ -10,7 +10,7 @@
 type handlerFunction = (req, res, next) => any;
 ```
 
-Defined in: [toastiebun.d.ts:91](https://github.com/IsCoffeeTho/toastiebun/blob/b0856e2151dd3507758dfa257e0685481e1c6b9d/src/toastiebun.d.ts#L91)
+Defined in: [toastiebun.d.ts:91](https://github.com/IsCoffeeTho/toastiebun/blob/981c459a335fb0c6b870014ba24220db92a8e805/src/toastiebun.d.ts#L91)
 
 HTTP Handler Function
 
