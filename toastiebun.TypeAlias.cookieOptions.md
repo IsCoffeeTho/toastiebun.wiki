@@ -10,7 +10,7 @@
 type cookieOptions = object;
 ```
 
-Defined in: [toastiebun.d.ts:230](https://github.com/IsCoffeeTho/toastiebun/blob/02e95fd6b6d30ddd87f96a333206826ce8fbc92e/src/toastiebun.d.ts#L230)
+Defined in: [toastiebun.d.ts:230](https://github.com/IsCoffeeTho/toastiebun/blob/ddbece48b742c039b74f2e092c9ecc809d58ba13/src/toastiebun.d.ts#L230)
 
 ## Type declaration
 
