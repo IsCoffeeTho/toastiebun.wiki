@@ -6,7 +6,7 @@
 
 # Class: websocket
 
-Defined in: [websocket.ts:5](https://github.com/IsCoffeeTho/toastiebun/blob/ddbece48b742c039b74f2e092c9ecc809d58ba13/src/websocket.ts#L5)
+Defined in: [websocket.ts:5](https://github.com/IsCoffeeTho/toastiebun/blob/55c0c925d04368f2fed798f7933afe69fed3ec05/src/websocket.ts#L5)
 
 ## Constructors
 
@@ -16,7 +16,7 @@ Defined in: [websocket.ts:5](https://github.com/IsCoffeeTho/toastiebun/blob/ddbe
 new websocket(): websocket
 ```
 
-Defined in: [websocket.ts:8](https://github.com/IsCoffeeTho/toastiebun/blob/ddbece48b742c039b74f2e092c9ecc809d58ba13/src/websocket.ts#L8)
+Defined in: [websocket.ts:8](https://github.com/IsCoffeeTho/toastiebun/blob/55c0c925d04368f2fed798f7933afe69fed3ec05/src/websocket.ts#L8)
 
 #### Returns
 
@@ -32,7 +32,7 @@ Defined in: [websocket.ts:8](https://github.com/IsCoffeeTho/toastiebun/blob/ddbe
 set baseWS(ws): void
 ```
 
-Defined in: [websocket.ts:13](https://github.com/IsCoffeeTho/toastiebun/blob/ddbece48b742c039b74f2e092c9ecc809d58ba13/src/websocket.ts#L13)
+Defined in: [websocket.ts:13](https://github.com/IsCoffeeTho/toastiebun/blob/55c0c925d04368f2fed798f7933afe69fed3ec05/src/websocket.ts#L13)
 
 ##### Parameters
 
@@ -52,7 +52,7 @@ Defined in: [websocket.ts:13](https://github.com/IsCoffeeTho/toastiebun/blob/ddb
 on<ev>(event, fn): EventEmitter<DefaultEventMap>
 ```
 
-Defined in: [websocket.ts:18](https://github.com/IsCoffeeTho/toastiebun/blob/ddbece48b742c039b74f2e092c9ecc809d58ba13/src/websocket.ts#L18)
+Defined in: [websocket.ts:18](https://github.com/IsCoffeeTho/toastiebun/blob/55c0c925d04368f2fed798f7933afe69fed3ec05/src/websocket.ts#L18)
 
 #### Type Parameters
 
@@ -80,7 +80,7 @@ Defined in: [websocket.ts:18](https://github.com/IsCoffeeTho/toastiebun/blob/ddb
 once<ev>(event, fn): EventEmitter<DefaultEventMap>
 ```
 
-Defined in: [websocket.ts:19](https://github.com/IsCoffeeTho/toastiebun/blob/ddbece48b742c039b74f2e092c9ecc809d58ba13/src/websocket.ts#L19)
+Defined in: [websocket.ts:19](https://github.com/IsCoffeeTho/toastiebun/blob/55c0c925d04368f2fed798f7933afe69fed3ec05/src/websocket.ts#L19)
 
 #### Type Parameters
 
@@ -108,7 +108,7 @@ Defined in: [websocket.ts:19](https://github.com/IsCoffeeTho/toastiebun/blob/ddb
 emit<ev>(event, ...args): boolean
 ```
 
-Defined in: [websocket.ts:20](https://github.com/IsCoffeeTho/toastiebun/blob/ddbece48b742c039b74f2e092c9ecc809d58ba13/src/websocket.ts#L20)
+Defined in: [websocket.ts:20](https://github.com/IsCoffeeTho/toastiebun/blob/55c0c925d04368f2fed798f7933afe69fed3ec05/src/websocket.ts#L20)
 
 #### Type Parameters
 
@@ -136,7 +136,7 @@ Defined in: [websocket.ts:20](https://github.com/IsCoffeeTho/toastiebun/blob/ddb
 send(m, compressed): boolean
 ```
 
-Defined in: [websocket.ts:22](https://github.com/IsCoffeeTho/toastiebun/blob/ddbece48b742c039b74f2e092c9ecc809d58ba13/src/websocket.ts#L22)
+Defined in: [websocket.ts:22](https://github.com/IsCoffeeTho/toastiebun/blob/55c0c925d04368f2fed798f7933afe69fed3ec05/src/websocket.ts#L22)
 
 #### Parameters
 
@@ -162,7 +162,7 @@ Defined in: [websocket.ts:22](https://github.com/IsCoffeeTho/toastiebun/blob/ddb
 close(): void
 ```
 
-Defined in: [websocket.ts:29](https://github.com/IsCoffeeTho/toastiebun/blob/ddbece48b742c039b74f2e092c9ecc809d58ba13/src/websocket.ts#L29)
+Defined in: [websocket.ts:29](https://github.com/IsCoffeeTho/toastiebun/blob/55c0c925d04368f2fed798f7933afe69fed3ec05/src/websocket.ts#L29)
 
 ##### Returns
 
@@ -174,7 +174,7 @@ Defined in: [websocket.ts:29](https://github.com/IsCoffeeTho/toastiebun/blob/ddb
 close(reason?): void
 ```
 
-Defined in: [websocket.ts:30](https://github.com/IsCoffeeTho/toastiebun/blob/ddbece48b742c039b74f2e092c9ecc809d58ba13/src/websocket.ts#L30)
+Defined in: [websocket.ts:30](https://github.com/IsCoffeeTho/toastiebun/blob/55c0c925d04368f2fed798f7933afe69fed3ec05/src/websocket.ts#L30)
 
 ##### Parameters
 
@@ -192,7 +192,7 @@ Defined in: [websocket.ts:30](https://github.com/IsCoffeeTho/toastiebun/blob/ddb
 close(code?): void
 ```
 
-Defined in: [websocket.ts:31](https://github.com/IsCoffeeTho/toastiebun/blob/ddbece48b742c039b74f2e092c9ecc809d58ba13/src/websocket.ts#L31)
+Defined in: [websocket.ts:31](https://github.com/IsCoffeeTho/toastiebun/blob/55c0c925d04368f2fed798f7933afe69fed3ec05/src/websocket.ts#L31)
 
 ##### Parameters
 
@@ -210,7 +210,7 @@ Defined in: [websocket.ts:31](https://github.com/IsCoffeeTho/toastiebun/blob/ddb
 close(code?, reason?): void
 ```
 
-Defined in: [websocket.ts:32](https://github.com/IsCoffeeTho/toastiebun/blob/ddbece48b742c039b74f2e092c9ecc809d58ba13/src/websocket.ts#L32)
+Defined in: [websocket.ts:32](https://github.com/IsCoffeeTho/toastiebun/blob/55c0c925d04368f2fed798f7933afe69fed3ec05/src/websocket.ts#L32)
 
 ##### Parameters
 
