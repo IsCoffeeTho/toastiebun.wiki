@@ -10,7 +10,7 @@
 type method = "GET" | "POST" | "PUT" | "PATCH" | "DELETE";
 ```
 
-Defined in: [toastiebun.d.ts:65](https://github.com/IsCoffeeTho/toastiebun/blob/55c0c925d04368f2fed798f7933afe69fed3ec05/src/toastiebun.d.ts#L65)
+Defined in: [toastiebun.d.ts:65](https://github.com/IsCoffeeTho/toastiebun/blob/2882a927bfea1a24ec9124c3bdce78faf2bf3b61/src/toastiebun.d.ts#L65)
 
 Represents HTTP methods commonly used in web development, including a catch all `"*"` and a `"MIDDLEWARE"` indicator
 to express special handling

@@ -6,7 +6,7 @@
 
 # Interface: websocketEvents
 
-Defined in: [toastiebun.d.ts:244](https://github.com/IsCoffeeTho/toastiebun/blob/55c0c925d04368f2fed798f7933afe69fed3ec05/src/toastiebun.d.ts#L244)
+Defined in: [toastiebun.d.ts:244](https://github.com/IsCoffeeTho/toastiebun/blob/2882a927bfea1a24ec9124c3bdce78faf2bf3b61/src/toastiebun.d.ts#L244)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [toastiebun.d.ts:244](https://github.com/IsCoffeeTho/toastiebun/blob
 data: [Buffer<ArrayBufferLike>];
 ```
 
-Defined in: [toastiebun.d.ts:245](https://github.com/IsCoffeeTho/toastiebun/blob/55c0c925d04368f2fed798f7933afe69fed3ec05/src/toastiebun.d.ts#L245)
+Defined in: [toastiebun.d.ts:245](https://github.com/IsCoffeeTho/toastiebun/blob/2882a927bfea1a24ec9124c3bdce78faf2bf3b61/src/toastiebun.d.ts#L245)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [toastiebun.d.ts:245](https://github.com/IsCoffeeTho/toastiebun/blob
 close: [number, string];
 ```
 
-Defined in: [toastiebun.d.ts:246](https://github.com/IsCoffeeTho/toastiebun/blob/55c0c925d04368f2fed798f7933afe69fed3ec05/src/toastiebun.d.ts#L246)
+Defined in: [toastiebun.d.ts:246](https://github.com/IsCoffeeTho/toastiebun/blob/2882a927bfea1a24ec9124c3bdce78faf2bf3b61/src/toastiebun.d.ts#L246)
 
 ***
 
@@ -36,4 +36,4 @@ Defined in: [toastiebun.d.ts:246](https://github.com/IsCoffeeTho/toastiebun/blob
 error: [Error];
 ```
 
-Defined in: [toastiebun.d.ts:247](https://github.com/IsCoffeeTho/toastiebun/blob/55c0c925d04368f2fed798f7933afe69fed3ec05/src/toastiebun.d.ts#L247)
+Defined in: [toastiebun.d.ts:247](https://github.com/IsCoffeeTho/toastiebun/blob/2882a927bfea1a24ec9124c3bdce78faf2bf3b61/src/toastiebun.d.ts#L247)

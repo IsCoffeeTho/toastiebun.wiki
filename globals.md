@@ -6,6 +6,7 @@
 
 ## Documents
 
+- [Dynamic Routes](../wiki/Document.Dynamic-Routes)
 - [Getting Started](../wiki/Document.Getting-Started)
 
 ## Namespaces
