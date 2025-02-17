@@ -21,4 +21,5 @@
 - [handlerFunction](../wiki/toastiebun.TypeAlias.handlerFunction)
 - [websocketHandler](../wiki/toastiebun.TypeAlias.websocketHandler)
 - [serverOptions](../wiki/toastiebun.TypeAlias.serverOptions)
+- [cookie](../wiki/toastiebun.TypeAlias.cookie)
 - [cookieOptions](../wiki/toastiebun.TypeAlias.cookieOptions)

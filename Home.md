@@ -30,7 +30,7 @@ app.get("/", (req, res) => {
 
 app.listen("127.0.0.1", 8000);
 ```
-![Hello from Tostiebun](./docs/.assets/HelloWorld.png)
+![Hello from Tostiebun](../wiki/_media/HelloWorld.png)
 
 ## Development
 ```bash

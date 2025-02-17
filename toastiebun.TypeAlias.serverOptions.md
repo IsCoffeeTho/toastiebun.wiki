@@ -10,7 +10,7 @@
 type serverOptions = object;
 ```
 
-Defined in: [toastiebun.d.ts:223](https://github.com/IsCoffeeTho/toastiebun/blob/2882a927bfea1a24ec9124c3bdce78faf2bf3b61/src/toastiebun.d.ts#L223)
+Defined in: [toastiebun.d.ts:223](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/toastiebun.d.ts#L223)
 
 ## Type declaration
 
