@@ -1,8 +1,8 @@
-[**toastiebun**](../wiki/Home)
+[**Documentation**](../wiki/Home)
 
 ***
 
-[toastiebun](../wiki/globals) / [toastiebun](../wiki/Namespace.toastiebun) / nextFn
+[Documentation](../wiki/Home) / [toastiebun](../wiki/Namespace.toastiebun) / nextFn
 
 # Type Alias: nextFn()
 
@@ -10,7 +10,7 @@
 type nextFn = () => any;
 ```
 
-Defined in: [toastiebun.d.ts:75](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/toastiebun.d.ts#L75)
+Defined in: [toastiebun.d.ts:270](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/toastiebun.d.ts#L270)
 
 Simple Function type to be used in the `next()` system.
 

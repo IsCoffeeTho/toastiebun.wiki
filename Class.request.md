@@ -1,12 +1,12 @@
-[**toastiebun**](../wiki/Home)
+[**Documentation**](../wiki/Home)
 
 ***
 
-[toastiebun](../wiki/globals) / request
+[Documentation](../wiki/Home) / request
 
 # Class: request
 
-Defined in: [request.ts:10](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/request.ts#L10)
+Defined in: [request.ts:17](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/request.ts#L17)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [request.ts:10](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3
 baseUrl: string;
 ```
 
-Defined in: [request.ts:23](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/request.ts#L23)
+Defined in: [request.ts:29](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/request.ts#L29)
 
 If the server has decided to delegate handling of a path to a middleware,
 the parent path that caused the handle to capture will be available here.
@@ -33,7 +33,7 @@ the parent path that caused the handle to capture will be available here.
 path: string;
 ```
 
-Defined in: [request.ts:30](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/request.ts#L30)
+Defined in: [request.ts:36](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/request.ts#L36)
 
 Provides the current path of the request.
 
@@ -49,11 +49,7 @@ Provides the current path of the request.
 cookies: Map<string, string | boolean>;
 ```
 
-Defined in: [request.ts:35](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/request.ts#L35)
-
-#### TODO
-
-write info
+Defined in: [request.ts:41](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/request.ts#L41)
 
 ***
 
@@ -63,7 +59,7 @@ write info
 routeStack: route[];
 ```
 
-Defined in: [request.ts:40](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/request.ts#L40)
+Defined in: [request.ts:46](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/request.ts#L46)
 
 Represents a list of all the routes that "caught" the request before this handler.
 
@@ -75,9 +71,9 @@ Represents a list of all the routes that "caught" the request before this handle
 readonly params: object;
 ```
 
-Defined in: [request.ts:56](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/request.ts#L56)
+Defined in: [request.ts:64](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/request.ts#L64)
 
-Search parameters of the request (if any)
+Path parameters of the request (if any)
 
 #### Index Signature
 
@@ -90,7 +86,9 @@ Search parameters of the request (if any)
 ```ts
 '/users/:id' -> '/users/a0b1c2d3e4f5g6h7i8j9'
 // would result in a 'params' with:
-`{"id":"a0b1c2d3e4f5g6h7i8j9"}`
+{
+	"id" : "a0b1c2d3e4f5g6h7i8j9"
+}
 ```
 
 ***
@@ -101,7 +99,7 @@ Search parameters of the request (if any)
 readonly query: URLSearchParams;
 ```
 
-Defined in: [request.ts:70](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/request.ts#L70)
+Defined in: [request.ts:78](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/request.ts#L78)
 
 Search query of the request (if any)
 
@@ -124,7 +122,7 @@ Search query of the request (if any)
 readonly ip: string;
 ```
 
-Defined in: [request.ts:76](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/request.ts#L76)
+Defined in: [request.ts:84](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/request.ts#L84)
 
 Internet Protocal Address of the request.
 
@@ -136,7 +134,7 @@ Internet Protocal Address of the request.
 originalUrl: string;
 ```
 
-Defined in: [request.ts:81](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/request.ts#L81)
+Defined in: [request.ts:89](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/request.ts#L89)
 
 #### TODO
 
@@ -150,7 +148,7 @@ write info
 hostname: string;
 ```
 
-Defined in: [request.ts:87](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/request.ts#L87)
+Defined in: [request.ts:95](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/request.ts#L95)
 
 Provided hostname of the request. Not garunteed to be accurate, but is provided using the
 `Host` header in the HTTP request
@@ -163,7 +161,7 @@ Provided hostname of the request. Not garunteed to be accurate, but is provided 
 data: any;
 ```
 
-Defined in: [request.ts:92](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/request.ts#L92)
+Defined in: [request.ts:100](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/request.ts#L100)
 
 Request persistent data for developers to manipulate and keep track of.
 
@@ -174,17 +172,17 @@ Request persistent data for developers to manipulate and keep track of.
 #### Get Signature
 
 ```ts
-get headers(): Headers
+get headers(): BunHeadersOverride;
 ```
 
-Defined in: [request.ts:132](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/request.ts#L132)
+Defined in: [request.ts:138](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/request.ts#L138)
 
 HTTP Headers of the request.
 [https://datatracker.ietf.org/doc/html/rfc2616#autoid-33](https://datatracker.ietf.org/doc/html/rfc2616#autoid-33)
 
 ##### Returns
 
-`Headers`
+`BunHeadersOverride`
 
 ***
 
@@ -193,10 +191,10 @@ HTTP Headers of the request.
 #### Get Signature
 
 ```ts
-get method(): method
+get method(): method;
 ```
 
-Defined in: [request.ts:137](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/request.ts#L137)
+Defined in: [request.ts:143](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/request.ts#L143)
 
 HTTP Method of the request.
 
@@ -211,10 +209,10 @@ HTTP Method of the request.
 #### Get Signature
 
 ```ts
-get app(): server
+get app(): server;
 ```
 
-Defined in: [request.ts:143](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/request.ts#L143)
+Defined in: [request.ts:149](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/request.ts#L149)
 
 Represents the toastiebun [server](../wiki/Class.server) that is serving the request.
 
@@ -233,10 +231,10 @@ Represents the toastiebun [server](../wiki/Class.server) that is serving the req
 #### Get Signature
 
 ```ts
-get fresh(): boolean
+get fresh(): boolean;
 ```
 
-Defined in: [request.ts:155](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/request.ts#L155)
+Defined in: [request.ts:161](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/request.ts#L161)
 
 Represents whether the clients cache should or shouldn't be updated
 
@@ -248,7 +246,7 @@ the HTTP/1.1 Caching Specification [https://tools.ietf.org/html/rfc7234](https:/
 
 ##### See
 
-[stale](../wiki/Class.request#stale)
+[stale](../wiki/#stale)
 
 ##### Returns
 
@@ -261,10 +259,10 @@ the HTTP/1.1 Caching Specification [https://tools.ietf.org/html/rfc7234](https:/
 #### Get Signature
 
 ```ts
-get stale(): boolean
+get stale(): boolean;
 ```
 
-Defined in: [request.ts:167](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/request.ts#L167)
+Defined in: [request.ts:173](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/request.ts#L173)
 
 Represents whether the clients cache should or shouldn't be updated
 
@@ -276,7 +274,7 @@ the HTTP/1.1 Caching Specification [https://tools.ietf.org/html/rfc7234](https:/
 
 ##### See
 
-[fresh](../wiki/Class.request#fresh)
+[fresh](../wiki/#fresh)
 
 ##### Returns
 
@@ -287,10 +285,10 @@ the HTTP/1.1 Caching Specification [https://tools.ietf.org/html/rfc7234](https:/
 ### text()
 
 ```ts
-text(): Promise<string>
+text(): Promise<string>;
 ```
 
-Defined in: [request.ts:176](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/request.ts#L176)
+Defined in: [request.ts:182](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/request.ts#L182)
 
 Returns text as a promise.
 
@@ -310,10 +308,10 @@ console.log(body);
 ### json()
 
 ```ts
-json(): Promise<unknown>
+json(): Promise<unknown>;
 ```
 
-Defined in: [request.ts:187](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/request.ts#L187)
+Defined in: [request.ts:193](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/request.ts#L193)
 
 Returns json as a promise
 
@@ -327,21 +325,3 @@ Returns json as a promise
 const body = await req.json()
 console.log(json);
 ```
-
-***
-
-### routeTrace()
-
-```ts
-routeTrace(): string[]
-```
-
-Defined in: [request.ts:194](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/request.ts#L194)
-
-#### Returns
-
-`string`[]
-
-#### TODO
-
-write info

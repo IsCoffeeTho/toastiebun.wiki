@@ -1,22 +1,22 @@
-[**toastiebun**](../wiki/Home)
+[**Documentation**](../wiki/Home)
 
 ***
 
-[toastiebun](../wiki/globals) / server
+[Documentation](../wiki/Home) / server
 
 # Class: server
 
-Defined in: [server.ts:13](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/server.ts#L13)
+Defined in: [server.ts:13](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/server.ts#L13)
 
 ## Constructors
 
-### new server()
+### Constructor
 
 ```ts
-new server(opt?): server
+new server(opt?): server;
 ```
 
-Defined in: [server.ts:34](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/server.ts#L34)
+Defined in: [server.ts:34](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/server.ts#L34)
 
 #### Parameters
 
@@ -26,7 +26,7 @@ Defined in: [server.ts:34](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd30
 
 #### Returns
 
-[`server`](../wiki/Class.server)
+`server`
 
 #### Example
 
@@ -50,7 +50,7 @@ app.listen("::1", 3000, () => {
 host: string = "";
 ```
 
-Defined in: [server.ts:18](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/server.ts#L18)
+Defined in: [server.ts:18](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/server.ts#L18)
 
 Hostname of the server, once bound
 
@@ -62,7 +62,7 @@ Hostname of the server, once bound
 port: number = 0;
 ```
 
-Defined in: [server.ts:20](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/server.ts#L20)
+Defined in: [server.ts:20](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/server.ts#L20)
 
 Port of the server, once bound
 
@@ -75,10 +75,10 @@ Implements a middleware server for requests.
 #### Call Signature
 
 ```ts
-use(middleware): this
+use(middleware): this;
 ```
 
-Defined in: [server.ts:39](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/server.ts#L39)
+Defined in: [server.ts:39](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/server.ts#L39)
 
 Hooks middleware on server.
 
@@ -86,7 +86,7 @@ Hooks middleware on server.
 
 ###### middleware
 
-[`server`](../wiki/Class.server)
+`server`
 
 ##### Returns
 
@@ -95,10 +95,10 @@ Hooks middleware on server.
 #### Call Signature
 
 ```ts
-use(path, middleware): this
+use(path, middleware): this;
 ```
 
-Defined in: [server.ts:41](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/server.ts#L41)
+Defined in: [server.ts:41](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/server.ts#L41)
 
 Hooks middleware on path.
 
@@ -110,7 +110,7 @@ Hooks middleware on path.
 
 ###### middleware
 
-[`server`](../wiki/Class.server)
+`server`
 
 ##### Returns
 
@@ -121,10 +121,10 @@ Hooks middleware on path.
 ### all()
 
 ```ts
-all(path, fn): server
+all(path, fn): server;
 ```
 
-Defined in: [server.ts:68](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/server.ts#L68)
+Defined in: [server.ts:68](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/server.ts#L68)
 
 #### Parameters
 
@@ -138,17 +138,17 @@ Defined in: [server.ts:68](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd30
 
 #### Returns
 
-[`server`](../wiki/Class.server)
+`server`
 
 ***
 
 ### get()
 
 ```ts
-get(path, fn): server
+get(path, fn): server;
 ```
 
-Defined in: [server.ts:69](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/server.ts#L69)
+Defined in: [server.ts:69](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/server.ts#L69)
 
 #### Parameters
 
@@ -162,17 +162,17 @@ Defined in: [server.ts:69](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd30
 
 #### Returns
 
-[`server`](../wiki/Class.server)
+`server`
 
 ***
 
 ### put()
 
 ```ts
-put(path, fn): server
+put(path, fn): server;
 ```
 
-Defined in: [server.ts:70](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/server.ts#L70)
+Defined in: [server.ts:70](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/server.ts#L70)
 
 #### Parameters
 
@@ -186,17 +186,17 @@ Defined in: [server.ts:70](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd30
 
 #### Returns
 
-[`server`](../wiki/Class.server)
+`server`
 
 ***
 
 ### post()
 
 ```ts
-post(path, fn): server
+post(path, fn): server;
 ```
 
-Defined in: [server.ts:71](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/server.ts#L71)
+Defined in: [server.ts:71](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/server.ts#L71)
 
 #### Parameters
 
@@ -210,17 +210,17 @@ Defined in: [server.ts:71](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd30
 
 #### Returns
 
-[`server`](../wiki/Class.server)
+`server`
 
 ***
 
 ### patch()
 
 ```ts
-patch(path, fn): server
+patch(path, fn): server;
 ```
 
-Defined in: [server.ts:72](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/server.ts#L72)
+Defined in: [server.ts:72](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/server.ts#L72)
 
 #### Parameters
 
@@ -234,17 +234,17 @@ Defined in: [server.ts:72](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd30
 
 #### Returns
 
-[`server`](../wiki/Class.server)
+`server`
 
 ***
 
 ### delete()
 
 ```ts
-delete(path, fn): server
+delete(path, fn): server;
 ```
 
-Defined in: [server.ts:73](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/server.ts#L73)
+Defined in: [server.ts:73](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/server.ts#L73)
 
 #### Parameters
 
@@ -258,17 +258,17 @@ Defined in: [server.ts:73](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd30
 
 #### Returns
 
-[`server`](../wiki/Class.server)
+`server`
 
 ***
 
 ### websocket()
 
 ```ts
-websocket(path, fn): server
+websocket(path, fn): server;
 ```
 
-Defined in: [server.ts:74](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/server.ts#L74)
+Defined in: [server.ts:74](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/server.ts#L74)
 
 #### Parameters
 
@@ -282,7 +282,7 @@ Defined in: [server.ts:74](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd30
 
 #### Returns
 
-[`server`](../wiki/Class.server)
+`server`
 
 ***
 
@@ -292,10 +292,10 @@ Defined in: [server.ts:74](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd30
 listen(
    host, 
    port, 
-   callback?): boolean
+   callback?): boolean;
 ```
 
-Defined in: [server.ts:168](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/server.ts#L168)
+Defined in: [server.ts:168](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/server.ts#L168)
 
 Hooks server to an Address and Port
 
@@ -319,4 +319,4 @@ Hooks server to an Address and Port
 
 #### See
 
-[server.constructor](../wiki/Class.server#constructors)
+[server.constructor](../wiki/#constructor)

@@ -1,8 +1,8 @@
-[**toastiebun**](../wiki/Home)
+[**Documentation**](../wiki/Home)
 
 ***
 
-[toastiebun](../wiki/globals) / toastiebun
+[Documentation](../wiki/Home) / toastiebun
 
 # toastiebun
 
@@ -23,3 +23,7 @@
 - [serverOptions](../wiki/toastiebun.TypeAlias.serverOptions)
 - [cookie](../wiki/toastiebun.TypeAlias.cookie)
 - [cookieOptions](../wiki/toastiebun.TypeAlias.cookieOptions)
+
+## Functions
+
+- [MIMETypeOfExt](../wiki/toastiebun.Function.MIMETypeOfExt)

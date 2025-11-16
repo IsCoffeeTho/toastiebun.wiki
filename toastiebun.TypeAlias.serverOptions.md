@@ -1,8 +1,8 @@
-[**toastiebun**](../wiki/Home)
+[**Documentation**](../wiki/Home)
 
 ***
 
-[toastiebun](../wiki/globals) / [toastiebun](../wiki/Namespace.toastiebun) / serverOptions
+[Documentation](../wiki/Home) / [toastiebun](../wiki/Namespace.toastiebun) / serverOptions
 
 # Type Alias: serverOptions
 
@@ -10,9 +10,9 @@
 type serverOptions = object;
 ```
 
-Defined in: [toastiebun.d.ts:223](https://github.com/IsCoffeeTho/toastiebun/blob/e6dd3038310b18c2a687b2d74ed11fd2c0ef5a43/src/toastiebun.d.ts#L223)
+Defined in: [toastiebun.d.ts:417](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/toastiebun.d.ts#L417)
 
-## Type declaration
+## Properties
 
 ### tls?
 
@@ -20,14 +20,19 @@ Defined in: [toastiebun.d.ts:223](https://github.com/IsCoffeeTho/toastiebun/blob
 optional tls: object;
 ```
 
-#### tls.key
+Defined in: [toastiebun.d.ts:418](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/toastiebun.d.ts#L418)
+
+| Name | Type | Defined in |
+| ------ | ------ | ------ |
+| `key` | `BunFile` | [toastiebun.d.ts:419](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/toastiebun.d.ts#L419) |
+| `cert` | `BunFile` | [toastiebun.d.ts:420](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/toastiebun.d.ts#L420) |
+
+***
+
+### defaultCookieOptions?
 
 ```ts
-key: BunFile;
+optional defaultCookieOptions: cookieOptions;
 ```
 
-#### tls.cert
-
-```ts
-cert: BunFile;
-```
+Defined in: [toastiebun.d.ts:422](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/toastiebun.d.ts#L422)
