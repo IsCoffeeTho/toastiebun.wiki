@@ -1,8 +1,8 @@
-[**Documentation**](../wiki/Home)
+[**toastiebun**](../wiki/Home)
 
 ***
 
-[Documentation](../wiki/Home) / [toastiebun](../wiki/Namespace.toastiebun) / method
+[toastiebun](../wiki/globals) / [toastiebun](../wiki/Namespace.toastiebun) / method
 
 # Type Alias: method
 
@@ -10,7 +10,7 @@
 type method = "GET" | "POST" | "PUT" | "PATCH" | "DELETE";
 ```
 
-Defined in: [toastiebun.d.ts:260](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/toastiebun.d.ts#L260)
+Defined in: [toastiebun.d.ts:260](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/toastiebun.d.ts#L260)
 
 Represents HTTP methods commonly used in web development, including a catch all `"*"` and a `"MIDDLEWARE"` indicator
 to express special handling

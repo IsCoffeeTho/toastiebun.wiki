@@ -1,8 +1,8 @@
-[**Documentation**](../wiki/Home)
+[**toastiebun**](../wiki/Home)
 
 ***
 
-[Documentation](../wiki/Home) / [toastiebun](../wiki/Namespace.toastiebun) / handlerFunction
+[toastiebun](../wiki/globals) / [toastiebun](../wiki/Namespace.toastiebun) / handlerFunction
 
 # Type Alias: handlerFunction()
 
@@ -10,7 +10,7 @@
 type handlerFunction = (req, res, next) => any;
 ```
 
-Defined in: [toastiebun.d.ts:286](https://github.com/IsCoffeeTho/toastiebun/blob/205144faefa056a7d116c81b8dbf06e796285235/src/toastiebun.d.ts#L286)
+Defined in: [toastiebun.d.ts:286](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/toastiebun.d.ts#L286)
 
 HTTP Handler Function
 

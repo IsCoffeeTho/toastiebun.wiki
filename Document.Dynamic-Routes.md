@@ -1,8 +1,8 @@
-[**Documentation**](../wiki/Home)
+[**toastiebun**](../wiki/Home)
 
 ***
 
-[Documentation](../wiki/Home) / Dynamic Routes
+[toastiebun](../wiki/globals) / Dynamic Routes
 
 # Dynamic Routes
 

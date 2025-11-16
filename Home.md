@@ -1,21 +1,42 @@
-**Documentation**
+**toastiebun**
 
 ***
 
-# Documentation
+# ToastieBun
 
-## Documents
+[![Unit Test](https://github.com/IsCoffeeTho/toastiebun/actions/workflows/test-bun.yml/badge.svg)](https://github.com/IsCoffeeTho/toastiebun/actions/workflows/test-bun.yml)
 
-- [Dynamic Routes](../wiki/Document.Dynamic-Routes)
-- [Getting Started](../wiki/Document.Getting-Started)
+[**`git`**](https://github.com/IsCoffeeTho/toastiebun) | [**`npm`**](https://www.npmjs.com/package/toastiebun) | [**`wiki`**](https://github.com/IsCoffeeTho/toastiebun/wiki)
 
-## Namespaces
+ToastieBun is an express like bun based http server framework.
 
-- [toastiebun](../wiki/Namespace.toastiebun)
+<img src="https://raw.githubusercontent.com/IsCoffeeTho/toastiebun/v0.4.3/assets/toastiebun.svg" height="300px" alt="Toastie (The Cat)">
 
-## Classes
+## Installation
+```bash
+bun install toastiebun
+```
+### Usage
+```ts
+// index.ts
 
-- [request](../wiki/Class.request)
-- [response](../wiki/Class.response)
-- [server](../wiki/Class.server)
-- [websocket](../wiki/Class.websocket)
+import toastiebun from "toastiebun";
+
+const app = new toastiebun.server();
+
+app.get("/", (req, res) => {
+	res.send("Hello from Toastiebun");
+})
+
+app.listen("127.0.0.1", 8000);
+```
+![Hello from Tostiebun](../wiki/_media/HelloWorld-example.png)
+
+## Development
+```bash
+# Unit Tests
+bun test
+
+# Mock Server @ http://localhost:3000
+bun start :: 3000
+```

@@ -1,8 +1,8 @@
-[**Documentation**](../wiki/Home)
+[**toastiebun**](../wiki/Home)
 
 ***
 
-[Documentation](../wiki/Home) / toastiebun
+[toastiebun](../wiki/globals) / toastiebun
 
 # toastiebun
 
