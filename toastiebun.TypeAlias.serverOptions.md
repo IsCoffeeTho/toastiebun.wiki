@@ -10,29 +10,39 @@
 type serverOptions = object;
 ```
 
-Defined in: [toastiebun.d.ts:417](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/toastiebun.d.ts#L417)
+Defined in: [src/toastiebun.d.ts:172](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/toastiebun.d.ts#L172)
 
 ## Properties
 
 ### tls?
 
 ```ts
-optional tls: object;
+optional tls?: object;
 ```
 
-Defined in: [toastiebun.d.ts:418](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/toastiebun.d.ts#L418)
+Defined in: [src/toastiebun.d.ts:173](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/toastiebun.d.ts#L173)
 
 | Name | Type | Defined in |
 | ------ | ------ | ------ |
-| `key` | `BunFile` | [toastiebun.d.ts:419](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/toastiebun.d.ts#L419) |
-| `cert` | `BunFile` | [toastiebun.d.ts:420](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/toastiebun.d.ts#L420) |
+| `key` | `BunFile` | [src/toastiebun.d.ts:174](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/toastiebun.d.ts#L174) |
+| `cert` | `BunFile` | [src/toastiebun.d.ts:175](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/toastiebun.d.ts#L175) |
+
+***
+
+### cors?
+
+```ts
+optional cors?: CORSOptions;
+```
+
+Defined in: [src/toastiebun.d.ts:177](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/toastiebun.d.ts#L177)
 
 ***
 
 ### defaultCookieOptions?
 
 ```ts
-optional defaultCookieOptions: cookieOptions;
+optional defaultCookieOptions?: cookieOptions;
 ```
 
-Defined in: [toastiebun.d.ts:422](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/toastiebun.d.ts#L422)
+Defined in: [src/toastiebun.d.ts:178](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/toastiebun.d.ts#L178)

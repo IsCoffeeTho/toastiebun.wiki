@@ -4,13 +4,13 @@
 
 [toastiebun](../wiki/globals) / [toastiebun](../wiki/Namespace.toastiebun) / handlerFunction
 
-# Type Alias: handlerFunction()
+# Type Alias: handlerFunction
 
 ```ts
 type handlerFunction = (req, res, next) => any;
 ```
 
-Defined in: [toastiebun.d.ts:286](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/toastiebun.d.ts#L286)
+Defined in: [src/toastiebun.d.ts:54](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/toastiebun.d.ts#L54)
 
 HTTP Handler Function
 

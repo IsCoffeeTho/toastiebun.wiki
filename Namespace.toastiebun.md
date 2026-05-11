@@ -12,6 +12,7 @@
 
 ## Interfaces
 
+- [ToastiebunError](../wiki/toastiebun.Interface.ToastiebunError)
 - [websocketEvents](../wiki/toastiebun.Interface.websocketEvents)
 
 ## Type Aliases
@@ -19,11 +20,9 @@
 - [method](../wiki/toastiebun.TypeAlias.method)
 - [nextFn](../wiki/toastiebun.TypeAlias.nextFn)
 - [handlerFunction](../wiki/toastiebun.TypeAlias.handlerFunction)
+- [optionsHandlerFunction](../wiki/toastiebun.TypeAlias.optionsHandlerFunction)
+- [errorHandlerFunction](../wiki/toastiebun.TypeAlias.errorHandlerFunction)
 - [websocketHandler](../wiki/toastiebun.TypeAlias.websocketHandler)
+- [route](../wiki/toastiebun.TypeAlias.route)
 - [serverOptions](../wiki/toastiebun.TypeAlias.serverOptions)
-- [cookie](../wiki/toastiebun.TypeAlias.cookie)
 - [cookieOptions](../wiki/toastiebun.TypeAlias.cookieOptions)
-
-## Functions
-
-- [MIMETypeOfExt](../wiki/toastiebun.Function.MIMETypeOfExt)

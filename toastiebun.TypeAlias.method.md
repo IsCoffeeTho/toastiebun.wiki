@@ -7,10 +7,10 @@
 # Type Alias: method
 
 ```ts
-type method = "GET" | "POST" | "PUT" | "PATCH" | "DELETE";
+type method = "GET" | "POST" | "PUT" | "PATCH" | "DELETE" | "OPTIONS";
 ```
 
-Defined in: [toastiebun.d.ts:260](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/toastiebun.d.ts#L260)
+Defined in: [src/toastiebun.d.ts:32](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/toastiebun.d.ts#L32)
 
 Represents HTTP methods commonly used in web development, including a catch all `"*"` and a `"MIDDLEWARE"` indicator
 to express special handling
@@ -23,5 +23,5 @@ The `method` type represents standard HTTP methods as strings, such as:
 - `"PATCH"`: The HTTP PATCH method applies partial modifications to a resource.
 
 ## Note for Development
-You may notice the missing `HEAD`, `TRACE`, `CONNECTION` and `OPTIONS` methods. These methods are
+You may notice the missing `HEAD`, `TRACE` and `CONNECTION` methods. These methods are
 purposely omitted from the Library due to them already being handled

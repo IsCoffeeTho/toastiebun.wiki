@@ -10,17 +10,17 @@
 type cookieOptions = object;
 ```
 
-Defined in: [toastiebun.d.ts:432](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/toastiebun.d.ts#L432)
+Defined in: [src/toastiebun.d.ts:184](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/toastiebun.d.ts#L184)
 
 ## Properties
 
 ### domain?
 
 ```ts
-optional domain: string;
+optional domain?: string;
 ```
 
-Defined in: [toastiebun.d.ts:449](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/toastiebun.d.ts#L449)
+Defined in: [src/toastiebun.d.ts:201](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/toastiebun.d.ts#L201)
 
 Defines the host to which the cookie will be sent.
 
@@ -34,7 +34,7 @@ Contrary to earlier specifications, leading dots in domain names (`.example.com`
 
 Multiple host/domain values are *not* allowed, but if a domain *is* specified, then subdomains are always include.
 
---- 
+---
 [source](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie#domaindomain-value)
 
 ***
@@ -42,17 +42,17 @@ Multiple host/domain values are *not* allowed, but if a domain *is* specified, t
 ### expires?
 
 ```ts
-optional expires: Date;
+optional expires?: Date;
 ```
 
-Defined in: [toastiebun.d.ts:459](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/toastiebun.d.ts#L459)
+Defined in: [src/toastiebun.d.ts:211](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/toastiebun.d.ts#L211)
 
 Indicates the maximum lifetime of the cookie as a Date.
 
 If unspecified, the cookie becomes a **session cookie**. A session finishes when the client shuts down, after which the session cookie is removed.
 If both `Expires` and `Max-Age` are set, `Max-Age` has precedence.
 
---- 
+---
 [source](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie#expiresdate)
 
 ***
@@ -60,10 +60,10 @@ If both `Expires` and `Max-Age` are set, `Max-Age` has precedence.
 ### httpOnly?
 
 ```ts
-optional httpOnly: boolean;
+optional httpOnly?: boolean;
 ```
 
-Defined in: [toastiebun.d.ts:468](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/toastiebun.d.ts#L468)
+Defined in: [src/toastiebun.d.ts:220](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/toastiebun.d.ts#L220)
 
 Forbids JavaScript from accessing the cookie, for example, though the `Document.cookie` property. Note that a cookie that has been created with
 `HttpOnly` will stell be sent with JavaScript initiated requests, for example, when calling `XMLHttpRequest.send()` or `fetch()`. This mitigates
@@ -77,10 +77,10 @@ attacks against cross-site scripting ([\`XSS\`](https://developer.mozilla.org/en
 ### maxAge?
 
 ```ts
-optional maxAge: Number;
+optional maxAge?: Number;
 ```
 
-Defined in: [toastiebun.d.ts:476](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/toastiebun.d.ts#L476)
+Defined in: [src/toastiebun.d.ts:228](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/toastiebun.d.ts#L228)
 
 Indicates the number of seconds until the cookie expires. A zero or negative number will expire the cookie immediately.
 If both `Expires` and `Max-Age` are set, `Max-Age` has precedence.
@@ -93,10 +93,10 @@ If both `Expires` and `Max-Age` are set, `Max-Age` has precedence.
 ### path?
 
 ```ts
-optional path: toastiebun.path;
+optional path?: toastiebun.path;
 ```
 
-Defined in: [toastiebun.d.ts:485](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/toastiebun.d.ts#L485)
+Defined in: [src/toastiebun.d.ts:237](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/toastiebun.d.ts#L237)
 
 Indicates the path that *must* exist in the requested URL for the browser to send the `Cookie` header.
 If omitted, this attribute defaults to the path component of the request URL.
@@ -110,21 +110,21 @@ For example, if a cookie is set by a request to `https://example.com/docs/Web/HT
 ### sameSite?
 
 ```ts
-optional sameSite: boolean | "Strict" | "Lax" | "None";
+optional sameSite?: boolean | "Strict" | "Lax" | "None";
 ```
 
-Defined in: [toastiebun.d.ts:520](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/toastiebun.d.ts#L520)
+Defined in: [src/toastiebun.d.ts:272](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/toastiebun.d.ts#L272)
 
 Controls whether or not a cookie is sent with cross-site requests: that is, requests originating from a different site, including the scheme,
 from the side that set the cookie. This provides some protection against certain cross-site attacks,
 including [cross-site requests forgery (CSRF)](https://developer.mozilla.org/en-US/docs/Glossary/CSRF) attacks.
 
 The possible attribute values are:
-## `Strict` 
+## `Strict`
 Send the cookie only for requests originating from the same site that set the cookie.
 ## `Lax`
 Send the cookie only for requests originating from the same site that set the cookie, and for
-cross-site requests that meet both of the following criteria:  
+cross-site requests that meet both of the following criteria:
 - The request is a top-level navigation: this essentially means that the request causes the URL shown in the browser's address bar to change.
   - This would exclude, for example, requests made using the [\`fetch()\`](https://developer.mozilla.org/en-US/docs/Web/API/Window/fetch) API,
 	   or requests from subresources from [\`\<img\>\`](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/img) or
@@ -145,7 +145,7 @@ cross-site requests that meet both of the following criteria:
 ## `None`
 Send the cookie with both cross-site and same-site requests. the `Secure` attribute must also be sent when using this value.
 
---- 
+---
 [source](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie#samesitesamesite-value)
 
 ***
@@ -153,10 +153,10 @@ Send the cookie with both cross-site and same-site requests. the `Secure` attrib
 ### secure?
 
 ```ts
-optional secure: boolean;
+optional secure?: boolean;
 ```
 
-Defined in: [toastiebun.d.ts:541](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/toastiebun.d.ts#L541)
+Defined in: [src/toastiebun.d.ts:293](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/toastiebun.d.ts#L293)
 
 Indicates that the cookie is sent to the server only when a request is made with the `https:` scheme (except on localhost),
 and therefore is more resistant to [man-in-the-middle](https://developer.mozilla.org/en-US/docs/Glossary/MitM) attacks.
@@ -164,7 +164,7 @@ and therefore is more resistant to [man-in-the-middle](https://developer.mozilla
 > **NOTE:** Do not assume that `Secure` prevents all access to sensitive information in cookies (session keys, login details, etc.).
 > Cookies with this attribute can still be read/modified either with access to the client's hard disk or from JavaScript if the
 > [`HttpOnly`](../wiki/#httponly) cookie attribute is not set.
-> 
+>
 > ```ts
 > res.cookie("secure-cookie", "super-secret-value", {
 > 	secure: true,
@@ -173,6 +173,6 @@ and therefore is more resistant to [man-in-the-middle](https://developer.mozilla
 > ```
 >
 > Insecure sites (`http:`) cannot set cookies with the `Secure` attribute. The `https:` requirements are ignored when the `Secure` attribute
-> is set by localhost. 
---- 
+> is set by localhost.
+---
 [source](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie#secure)

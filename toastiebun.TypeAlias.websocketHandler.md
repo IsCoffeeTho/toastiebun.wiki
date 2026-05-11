@@ -4,13 +4,13 @@
 
 [toastiebun](../wiki/globals) / [toastiebun](../wiki/Namespace.toastiebun) / websocketHandler
 
-# Type Alias: websocketHandler()
+# Type Alias: websocketHandler
 
 ```ts
 type websocketHandler = (ws) => void;
 ```
 
-Defined in: [toastiebun.d.ts:296](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/toastiebun.d.ts#L296)
+Defined in: [src/toastiebun.d.ts:75](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/toastiebun.d.ts#L75)
 
 WebSocket Handler Function
 

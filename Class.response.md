@@ -6,7 +6,117 @@
 
 # Class: response
 
-Defined in: [response.ts:13](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/response.ts#L13)
+Defined in: [src/response.ts:15](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L15)
+
+## Properties
+
+### body
+
+```ts
+protected body: any;
+```
+
+Defined in: [src/response.ts:16](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L16)
+
+***
+
+### statusCode
+
+```ts
+protected statusCode: HTTPStatus;
+```
+
+Defined in: [src/response.ts:17](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L17)
+
+***
+
+### headers
+
+```ts
+protected headers: Headers;
+```
+
+Defined in: [src/response.ts:18](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L18)
+
+***
+
+### contentType
+
+```ts
+protected contentType: string | null;
+```
+
+Defined in: [src/response.ts:19](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L19)
+
+***
+
+### sentHeaders
+
+```ts
+protected sentHeaders: boolean = false;
+```
+
+Defined in: [src/response.ts:20](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L20)
+
+***
+
+### parent
+
+```ts
+protected parent: server;
+```
+
+Defined in: [src/response.ts:21](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L21)
+
+***
+
+### cookies
+
+```ts
+protected cookies: Map<string, cookie>;
+```
+
+Defined in: [src/response.ts:22](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L22)
+
+***
+
+### req
+
+```ts
+protected req: Request;
+```
+
+Defined in: [src/response.ts:23](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L23)
+
+***
+
+### defaultCookieOptions
+
+```ts
+protected defaultCookieOptions: cookieOptions;
+```
+
+Defined in: [src/response.ts:24](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L24)
+
+***
+
+### options
+
+```ts
+options: CORSOptions & object | null = null;
+```
+
+Defined in: [src/response.ts:25](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L25)
+
+***
+
+### InvalidHeaderAccess
+
+```ts
+static InvalidHeaderAccess: Error;
+```
+
+Defined in: [src/response.ts:311](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L311)
 
 ## Accessors
 
@@ -18,7 +128,7 @@ Defined in: [response.ts:13](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8
 get app(): server;
 ```
 
-Defined in: [response.ts:37](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/response.ts#L37)
+Defined in: [src/response.ts:40](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L40)
 
 The parent toastiebun server
 
@@ -36,7 +146,7 @@ The parent toastiebun server
 get headerSent(): boolean;
 ```
 
-Defined in: [response.ts:44](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/response.ts#L44)
+Defined in: [src/response.ts:47](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L47)
 
 Indicates that request has been handled
 
@@ -54,7 +164,7 @@ Indicates that request has been handled
 get asBunResponse(): Response;
 ```
 
-Defined in: [response.ts:228](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/response.ts#L228)
+Defined in: [src/response.ts:243](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L243)
 
 ##### TODO
 
@@ -74,7 +184,7 @@ re implement for a more robust response build system
 get(field): string | null;
 ```
 
-Defined in: [response.ts:51](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/response.ts#L51)
+Defined in: [src/response.ts:54](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L54)
 
 Retrieve a header that has been added to the response;
 
@@ -96,7 +206,7 @@ Retrieve a header that has been added to the response;
 append(field, value?): response;
 ```
 
-Defined in: [response.ts:58](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/response.ts#L58)
+Defined in: [src/response.ts:61](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L61)
 
 Set a header value in the response
 
@@ -108,7 +218,7 @@ Set a header value in the response
 
 ##### value?
 
-`string` | `string`[]
+`string` \| `string`[]
 
 #### Returns
 
@@ -125,7 +235,7 @@ cookie(
    options?): response;
 ```
 
-Defined in: [response.ts:72](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/response.ts#L72)
+Defined in: [src/response.ts:75](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L75)
 
 Set a cookie with a value
 
@@ -141,7 +251,7 @@ Set a cookie with a value
 
 ##### options?
 
-[`cookieOptions`](../wiki/toastiebun.TypeAlias.cookieOptions)
+[`cookieOptions`](../wiki/TypeAlias.cookieOptions)
 
 #### Returns
 
@@ -155,7 +265,7 @@ Set a cookie with a value
 clearCookie(name): response;
 ```
 
-Defined in: [response.ts:88](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/response.ts#L88)
+Defined in: [src/response.ts:91](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L91)
 
 Remove a cookie
 
@@ -181,7 +291,7 @@ Remove a cookie
 disableCache(): response;
 ```
 
-Defined in: [response.ts:104](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/response.ts#L104)
+Defined in: [src/response.ts:107](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L107)
 
 Forcefully tells the browser not to store a copy locally for caching reasons.
 
@@ -199,7 +309,7 @@ Sets the `Cache-Control` header to `no-store`
 status(code): response;
 ```
 
-Defined in: [response.ts:115](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/response.ts#L115)
+Defined in: [src/response.ts:118](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L118)
 
 Sets the HTTP status code of the response.
 
@@ -207,7 +317,7 @@ Sets the HTTP status code of the response.
 
 ##### code
 
-[`HTTPStatus`](../wiki/toastiebun.Enumeration.HTTPStatus)
+[`HTTPStatus`](../wiki/Enumeration.HTTPStatus)
 
 #### Returns
 
@@ -225,7 +335,7 @@ Sets the HTTP status code of the response.
 end(): boolean;
 ```
 
-Defined in: [response.ts:124](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/response.ts#L124)
+Defined in: [src/response.ts:127](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L127)
 
 Marks that the request is finished being processed
 
@@ -235,13 +345,37 @@ Marks that the request is finished being processed
 
 ***
 
+### error()
+
+```ts
+error(code, message): void;
+```
+
+Defined in: [src/response.ts:136](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L136)
+
+#### Parameters
+
+##### code
+
+`number`
+
+##### message
+
+`string`
+
+#### Returns
+
+`void`
+
+***
+
 ### send()
 
 ```ts
 send(body): boolean;
 ```
 
-Defined in: [response.ts:133](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/response.ts#L133)
+Defined in: [src/response.ts:148](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L148)
 
 #### Parameters
 
@@ -261,7 +395,7 @@ Defined in: [response.ts:133](https://github.com/IsCoffeeTho/toastiebun/blob/2ac
 sendStatic(path, errorCallback?): boolean;
 ```
 
-Defined in: [response.ts:159](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/response.ts#L159)
+Defined in: [src/response.ts:174](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L174)
 
 Based on caching headers, will send only if the cached version is stale or not present
 
@@ -287,7 +421,7 @@ Based on caching headers, will send only if the cached version is stale or not p
 sendFile(path, errorCallback?): boolean;
 ```
 
-Defined in: [response.ts:177](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/response.ts#L177)
+Defined in: [src/response.ts:192](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L192)
 
 Will send a file through the BunFile type.
 
@@ -313,7 +447,7 @@ Will send a file through the BunFile type.
 type(type): response;
 ```
 
-Defined in: [response.ts:204](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/response.ts#L204)
+Defined in: [src/response.ts:219](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L219)
 
 Informs the client about the media type of the returned data.
 
@@ -335,7 +469,7 @@ Informs the client about the media type of the returned data.
 redirect(path, errorCallback?): boolean;
 ```
 
-Defined in: [response.ts:209](https://github.com/IsCoffeeTho/toastiebun/blob/2ac8e58b195ea98ad4bd5d16672c79105fa5aa5e/src/response.ts#L209)
+Defined in: [src/response.ts:224](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L224)
 
 #### Parameters
 
