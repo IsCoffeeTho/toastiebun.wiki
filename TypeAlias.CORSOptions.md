@@ -10,7 +10,7 @@
 type CORSOptions = object;
 ```
 
-Defined in: [src/utils.ts:282](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/utils.ts#L282)
+Defined in: [src/utils.ts:282](https://github.com/IsCoffeeTho/toastiebun/blob/0cf897981a3704832524af6923103fa59931254f/src/utils.ts#L282)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/utils.ts:282](https://github.com/IsCoffeeTho/toastiebun/blob/05
 origins?: string[];
 ```
 
-Defined in: [src/utils.ts:283](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/utils.ts#L283)
+Defined in: [src/utils.ts:283](https://github.com/IsCoffeeTho/toastiebun/blob/0cf897981a3704832524af6923103fa59931254f/src/utils.ts#L283)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [src/utils.ts:283](https://github.com/IsCoffeeTho/toastiebun/blob/05
 allowHeaders?: string[];
 ```
 
-Defined in: [src/utils.ts:284](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/utils.ts#L284)
+Defined in: [src/utils.ts:284](https://github.com/IsCoffeeTho/toastiebun/blob/0cf897981a3704832524af6923103fa59931254f/src/utils.ts#L284)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/utils.ts:284](https://github.com/IsCoffeeTho/toastiebun/blob/05
 exposeHeaders?: string[];
 ```
 
-Defined in: [src/utils.ts:285](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/utils.ts#L285)
+Defined in: [src/utils.ts:285](https://github.com/IsCoffeeTho/toastiebun/blob/0cf897981a3704832524af6923103fa59931254f/src/utils.ts#L285)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/utils.ts:285](https://github.com/IsCoffeeTho/toastiebun/blob/05
 maxAge?: number;
 ```
 
-Defined in: [src/utils.ts:286](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/utils.ts#L286)
+Defined in: [src/utils.ts:286](https://github.com/IsCoffeeTho/toastiebun/blob/0cf897981a3704832524af6923103fa59931254f/src/utils.ts#L286)
 
 ***
 
@@ -60,4 +60,4 @@ Defined in: [src/utils.ts:286](https://github.com/IsCoffeeTho/toastiebun/blob/05
 allowCredentials?: boolean;
 ```
 
-Defined in: [src/utils.ts:287](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/utils.ts#L287)
+Defined in: [src/utils.ts:287](https://github.com/IsCoffeeTho/toastiebun/blob/0cf897981a3704832524af6923103fa59931254f/src/utils.ts#L287)

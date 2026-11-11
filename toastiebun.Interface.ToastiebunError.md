@@ -6,7 +6,7 @@
 
 # Interface: ToastiebunError
 
-Defined in: [src/toastiebun.d.ts:12](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/toastiebun.d.ts#L12)
+Defined in: [src/toastiebun.d.ts:12](https://github.com/IsCoffeeTho/toastiebun/blob/0cf897981a3704832524af6923103fa59931254f/src/toastiebun.d.ts#L12)
 
 ## Extends
 
@@ -20,7 +20,7 @@ Defined in: [src/toastiebun.d.ts:12](https://github.com/IsCoffeeTho/toastiebun/b
 status: number;
 ```
 
-Defined in: [src/toastiebun.d.ts:14](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/toastiebun.d.ts#L14)
+Defined in: [src/toastiebun.d.ts:14](https://github.com/IsCoffeeTho/toastiebun/blob/0cf897981a3704832524af6923103fa59931254f/src/toastiebun.d.ts#L14)
 
 ***
 
@@ -88,7 +88,7 @@ The cause of the error.
 constructor(status, message): any;
 ```
 
-Defined in: [src/toastiebun.d.ts:13](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/toastiebun.d.ts#L13)
+Defined in: [src/toastiebun.d.ts:13](https://github.com/IsCoffeeTho/toastiebun/blob/0cf897981a3704832524af6923103fa59931254f/src/toastiebun.d.ts#L13)
 
 The initial value of Object.prototype.constructor is the standard built-in Object constructor.
 

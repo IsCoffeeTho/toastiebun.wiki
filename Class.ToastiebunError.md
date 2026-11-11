@@ -6,7 +6,7 @@
 
 # Class: ToastiebunError
 
-Defined in: [src/utils.ts:1](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/utils.ts#L1)
+Defined in: [src/utils.ts:1](https://github.com/IsCoffeeTho/toastiebun/blob/0cf897981a3704832524af6923103fa59931254f/src/utils.ts#L1)
 
 ## Extends
 
@@ -20,7 +20,7 @@ Defined in: [src/utils.ts:1](https://github.com/IsCoffeeTho/toastiebun/blob/05a0
 new ToastiebunError(status, message): ToastiebunError;
 ```
 
-Defined in: [src/utils.ts:2](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/utils.ts#L2)
+Defined in: [src/utils.ts:2](https://github.com/IsCoffeeTho/toastiebun/blob/0cf897981a3704832524af6923103fa59931254f/src/utils.ts#L2)
 
 #### Parameters
 
@@ -48,7 +48,7 @@ Defined in: [src/utils.ts:2](https://github.com/IsCoffeeTho/toastiebun/blob/05a0
 status: number;
 ```
 
-Defined in: [src/utils.ts:3](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/utils.ts#L3)
+Defined in: [src/utils.ts:3](https://github.com/IsCoffeeTho/toastiebun/blob/0cf897981a3704832524af6923103fa59931254f/src/utils.ts#L3)
 
 ***
 

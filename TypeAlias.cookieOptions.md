@@ -10,7 +10,7 @@
 type cookieOptions = object;
 ```
 
-Defined in: [src/utils.ts:290](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/utils.ts#L290)
+Defined in: [src/utils.ts:290](https://github.com/IsCoffeeTho/toastiebun/blob/0cf897981a3704832524af6923103fa59931254f/src/utils.ts#L290)
 
 ## Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/utils.ts:290](https://github.com/IsCoffeeTho/toastiebun/blob/05
 domain?: string;
 ```
 
-Defined in: [src/utils.ts:291](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/utils.ts#L291)
+Defined in: [src/utils.ts:291](https://github.com/IsCoffeeTho/toastiebun/blob/0cf897981a3704832524af6923103fa59931254f/src/utils.ts#L291)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [src/utils.ts:291](https://github.com/IsCoffeeTho/toastiebun/blob/05
 expires?: Date;
 ```
 
-Defined in: [src/utils.ts:292](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/utils.ts#L292)
+Defined in: [src/utils.ts:292](https://github.com/IsCoffeeTho/toastiebun/blob/0cf897981a3704832524af6923103fa59931254f/src/utils.ts#L292)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/utils.ts:292](https://github.com/IsCoffeeTho/toastiebun/blob/05
 httpOnly?: boolean;
 ```
 
-Defined in: [src/utils.ts:293](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/utils.ts#L293)
+Defined in: [src/utils.ts:293](https://github.com/IsCoffeeTho/toastiebun/blob/0cf897981a3704832524af6923103fa59931254f/src/utils.ts#L293)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/utils.ts:293](https://github.com/IsCoffeeTho/toastiebun/blob/05
 maxAge?: Number;
 ```
 
-Defined in: [src/utils.ts:294](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/utils.ts#L294)
+Defined in: [src/utils.ts:294](https://github.com/IsCoffeeTho/toastiebun/blob/0cf897981a3704832524af6923103fa59931254f/src/utils.ts#L294)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [src/utils.ts:294](https://github.com/IsCoffeeTho/toastiebun/blob/05
 path?: string;
 ```
 
-Defined in: [src/utils.ts:295](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/utils.ts#L295)
+Defined in: [src/utils.ts:295](https://github.com/IsCoffeeTho/toastiebun/blob/0cf897981a3704832524af6923103fa59931254f/src/utils.ts#L295)
 
 ***
 
@@ -70,7 +70,7 @@ Defined in: [src/utils.ts:295](https://github.com/IsCoffeeTho/toastiebun/blob/05
 sameSite?: boolean | "Strict" | "Lax" | "None";
 ```
 
-Defined in: [src/utils.ts:296](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/utils.ts#L296)
+Defined in: [src/utils.ts:296](https://github.com/IsCoffeeTho/toastiebun/blob/0cf897981a3704832524af6923103fa59931254f/src/utils.ts#L296)
 
 ***
 
@@ -80,4 +80,4 @@ Defined in: [src/utils.ts:296](https://github.com/IsCoffeeTho/toastiebun/blob/05
 secure?: boolean;
 ```
 
-Defined in: [src/utils.ts:297](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/utils.ts#L297)
+Defined in: [src/utils.ts:297](https://github.com/IsCoffeeTho/toastiebun/blob/0cf897981a3704832524af6923103fa59931254f/src/utils.ts#L297)
