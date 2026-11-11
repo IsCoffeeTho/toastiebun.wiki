@@ -10,7 +10,7 @@
 type websocketHandler = (ws) => void;
 ```
 
-Defined in: [src/toastiebun.d.ts:75](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/toastiebun.d.ts#L75)
+Defined in: [src/toastiebun.d.ts:75](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/toastiebun.d.ts#L75)
 
 WebSocket Handler Function
 

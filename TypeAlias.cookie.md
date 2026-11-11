@@ -10,7 +10,7 @@
 type cookie = object & cookieOptions;
 ```
 
-Defined in: [src/utils.ts:302](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/utils.ts#L302)
+Defined in: [src/utils.ts:300](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/utils.ts#L300)
 
 ## Type Declaration
 

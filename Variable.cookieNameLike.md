@@ -10,4 +10,4 @@
 const cookieNameLike: RegExp;
 ```
 
-Defined in: [src/response.ts:10](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/response.ts#L10)
+Defined in: [src/response.ts:10](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/response.ts#L10)

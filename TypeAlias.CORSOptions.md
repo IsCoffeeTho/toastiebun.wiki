@@ -10,54 +10,54 @@
 type CORSOptions = object;
 ```
 
-Defined in: [src/utils.ts:284](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/utils.ts#L284)
+Defined in: [src/utils.ts:282](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/utils.ts#L282)
 
 ## Properties
 
 ### origins?
 
 ```ts
-optional origins?: string[];
+origins?: string[];
 ```
 
-Defined in: [src/utils.ts:285](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/utils.ts#L285)
+Defined in: [src/utils.ts:283](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/utils.ts#L283)
 
 ***
 
 ### allowHeaders?
 
 ```ts
-optional allowHeaders?: string[];
+allowHeaders?: string[];
 ```
 
-Defined in: [src/utils.ts:286](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/utils.ts#L286)
+Defined in: [src/utils.ts:284](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/utils.ts#L284)
 
 ***
 
 ### exposeHeaders?
 
 ```ts
-optional exposeHeaders?: string[];
+exposeHeaders?: string[];
 ```
 
-Defined in: [src/utils.ts:287](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/utils.ts#L287)
+Defined in: [src/utils.ts:285](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/utils.ts#L285)
 
 ***
 
 ### maxAge?
 
 ```ts
-optional maxAge?: number;
+maxAge?: number;
 ```
 
-Defined in: [src/utils.ts:288](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/utils.ts#L288)
+Defined in: [src/utils.ts:286](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/utils.ts#L286)
 
 ***
 
 ### allowCredentials?
 
 ```ts
-optional allowCredentials?: boolean;
+allowCredentials?: boolean;
 ```
 
-Defined in: [src/utils.ts:289](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/utils.ts#L289)
+Defined in: [src/utils.ts:287](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/utils.ts#L287)

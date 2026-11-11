@@ -6,7 +6,7 @@
 
 # Interface: ToastiebunError
 
-Defined in: [src/toastiebun.d.ts:12](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/toastiebun.d.ts#L12)
+Defined in: [src/toastiebun.d.ts:12](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/toastiebun.d.ts#L12)
 
 ## Extends
 
@@ -20,7 +20,7 @@ Defined in: [src/toastiebun.d.ts:12](https://github.com/IsCoffeeTho/toastiebun/b
 status: number;
 ```
 
-Defined in: [src/toastiebun.d.ts:14](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/toastiebun.d.ts#L14)
+Defined in: [src/toastiebun.d.ts:14](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/toastiebun.d.ts#L14)
 
 ***
 
@@ -34,9 +34,7 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1076
 
 #### Inherited from
 
-```ts
-Error.name
-```
+`Error.name`
 
 ***
 
@@ -50,32 +48,28 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1077
 
 #### Inherited from
 
-```ts
-Error.message
-```
+`Error.message`
 
 ***
 
 ### stack?
 
 ```ts
-optional stack?: string;
+stack?: string;
 ```
 
 Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1078
 
 #### Inherited from
 
-```ts
-Error.stack
-```
+`Error.stack`
 
 ***
 
 ### cause?
 
 ```ts
-optional cause?: unknown;
+cause?: unknown;
 ```
 
 Defined in: node\_modules/typescript/lib/lib.es2022.error.d.ts:26
@@ -84,9 +78,7 @@ The cause of the error.
 
 #### Inherited from
 
-```ts
-Error.cause
-```
+`Error.cause`
 
 ## Methods
 
@@ -96,7 +88,7 @@ Error.cause
 constructor(status, message): any;
 ```
 
-Defined in: [src/toastiebun.d.ts:13](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/toastiebun.d.ts#L13)
+Defined in: [src/toastiebun.d.ts:13](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/toastiebun.d.ts#L13)
 
 The initial value of Object.prototype.constructor is the standard built-in Object constructor.
 

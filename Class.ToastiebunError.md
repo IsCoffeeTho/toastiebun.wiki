@@ -6,7 +6,7 @@
 
 # Class: ToastiebunError
 
-Defined in: [src/utils.ts:1](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/utils.ts#L1)
+Defined in: [src/utils.ts:1](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/utils.ts#L1)
 
 ## Extends
 
@@ -20,7 +20,7 @@ Defined in: [src/utils.ts:1](https://github.com/IsCoffeeTho/toastiebun/blob/4b36
 new ToastiebunError(status, message): ToastiebunError;
 ```
 
-Defined in: [src/utils.ts:2](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/utils.ts#L2)
+Defined in: [src/utils.ts:2](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/utils.ts#L2)
 
 #### Parameters
 
@@ -38,9 +38,7 @@ Defined in: [src/utils.ts:2](https://github.com/IsCoffeeTho/toastiebun/blob/4b36
 
 #### Overrides
 
-```ts
-Error.constructor
-```
+`Error.constructor`
 
 ## Properties
 
@@ -50,7 +48,7 @@ Error.constructor
 status: number;
 ```
 
-Defined in: [src/utils.ts:3](https://github.com/IsCoffeeTho/toastiebun/blob/4b366bea5f56c7a73a5a0691c9bdbde82c16fcb7/src/utils.ts#L3)
+Defined in: [src/utils.ts:3](https://github.com/IsCoffeeTho/toastiebun/blob/05a0aae6a8524860c27cbf1124fa0c390f65188d/src/utils.ts#L3)
 
 ***
 
@@ -64,9 +62,7 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1076
 
 #### Inherited from
 
-```ts
-Error.name
-```
+`Error.name`
 
 ***
 
@@ -80,32 +76,28 @@ Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1077
 
 #### Inherited from
 
-```ts
-Error.message
-```
+`Error.message`
 
 ***
 
 ### stack?
 
 ```ts
-optional stack?: string;
+stack?: string;
 ```
 
 Defined in: node\_modules/typescript/lib/lib.es5.d.ts:1078
 
 #### Inherited from
 
-```ts
-Error.stack
-```
+`Error.stack`
 
 ***
 
 ### cause?
 
 ```ts
-optional cause?: unknown;
+cause?: unknown;
 ```
 
 Defined in: node\_modules/typescript/lib/lib.es2022.error.d.ts:26
@@ -114,9 +106,7 @@ The cause of the error.
 
 #### Inherited from
 
-```ts
-Error.cause
-```
+`Error.cause`
 
 ***
 
@@ -140,9 +130,7 @@ not capture any frames.
 
 #### Inherited from
 
-```ts
-Error.stackTraceLimit
-```
+`Error.stackTraceLimit`
 
 ## Methods
 
@@ -170,9 +158,7 @@ Indicates whether the argument provided is a built-in Error instance or not.
 
 ##### Inherited from
 
-```ts
-Error.isError
-```
+`Error.isError`
 
 #### Call Signature
 
@@ -180,7 +166,7 @@ Error.isError
 static isError(value): value is Error;
 ```
 
-Defined in: node\_modules/bun-types/globals.d.ts:1037
+Defined in: node\_modules/bun-types/globals.d.ts:1090
 
 Check if a value is an instance of Error
 
@@ -200,9 +186,7 @@ True if the value is an instance of Error, false otherwise
 
 ##### Inherited from
 
-```ts
-Error.isError
-```
+`Error.isError`
 
 ***
 
@@ -276,9 +260,7 @@ a();
 
 ##### Inherited from
 
-```ts
-Error.captureStackTrace
-```
+`Error.captureStackTrace`
 
 #### Call Signature
 
@@ -286,7 +268,7 @@ Error.captureStackTrace
 static captureStackTrace(targetObject, constructorOpt?): void;
 ```
 
-Defined in: node\_modules/bun-types/globals.d.ts:1042
+Defined in: node\_modules/bun-types/globals.d.ts:1095
 
 Create .stack property on a target object
 
@@ -306,9 +288,7 @@ Create .stack property on a target object
 
 ##### Inherited from
 
-```ts
-Error.captureStackTrace
-```
+`Error.captureStackTrace`
 
 ***
 
@@ -340,6 +320,4 @@ https://v8.dev/docs/stack-trace-api#customizing-stack-traces
 
 #### Inherited from
 
-```ts
-Error.prepareStackTrace
-```
+`Error.prepareStackTrace`

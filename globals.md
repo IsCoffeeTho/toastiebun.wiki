@@ -28,7 +28,6 @@
 
 ## Type Aliases
 
-- [method](../wiki/TypeAlias.method)
 - [CORSOptions](../wiki/TypeAlias.CORSOptions)
 - [cookieOptions](../wiki/TypeAlias.cookieOptions)
 - [cookie](../wiki/TypeAlias.cookie)
